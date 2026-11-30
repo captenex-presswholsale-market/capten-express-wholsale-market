@@ -1,7 +1,7 @@
 {
   "brand": "Capten Express Wholesale Market",
-  "generatedAt": "2026-11-30T07:55:19Z",
-  "totalProducts": 293,
+  "generatedAt": "2026-11-30T07:59:11Z",
+  "totalProducts": 301,
   "categories": [
     {
       "id": "bags",
@@ -90,6 +90,17 @@
         "bn": "লিপস্টিক ও লিপ কেয়ার"
       },
       "count": 23
+    },
+    {
+      "id": "makup-bursh",
+      "code": "BR",
+      "order": 11,
+      "names": {
+        "en": "Makeup Brushes & Kits",
+        "hi": "मेकअप ब्रश और किट",
+        "bn": "মেকআপ ব্রাশ ও কিট"
+      },
+      "count": 8
     },
     {
       "id": "makup-powder",
@@ -2503,6 +2514,86 @@
       "isAutoTitle": false,
       "image": "raw_data/lipstik/Want%20them%20All_%20ANNY%20nail%20polishes.jpg",
       "rawPath": "raw_data/lipstik/Want them All_ ANNY nail polishes.jpg"
+    },
+    {
+      "id": "makup-bursh/download (10).jpg",
+      "sku": "CE-BR-001",
+      "category": "makup-bursh",
+      "categoryCode": "BR",
+      "title": "Makeup Brushes - Design CE-BR-001",
+      "isAutoTitle": true,
+      "image": "raw_data/makup-bursh/download%20%2810%29.jpg",
+      "rawPath": "raw_data/makup-bursh/download (10).jpg"
+    },
+    {
+      "id": "makup-bursh/download (11).jpg",
+      "sku": "CE-BR-002",
+      "category": "makup-bursh",
+      "categoryCode": "BR",
+      "title": "Makeup Brushes - Design CE-BR-002",
+      "isAutoTitle": true,
+      "image": "raw_data/makup-bursh/download%20%2811%29.jpg",
+      "rawPath": "raw_data/makup-bursh/download (11).jpg"
+    },
+    {
+      "id": "makup-bursh/download (8).jpg",
+      "sku": "CE-BR-003",
+      "category": "makup-bursh",
+      "categoryCode": "BR",
+      "title": "Makeup Brushes - Design CE-BR-003",
+      "isAutoTitle": true,
+      "image": "raw_data/makup-bursh/download%20%288%29.jpg",
+      "rawPath": "raw_data/makup-bursh/download (8).jpg"
+    },
+    {
+      "id": "makup-bursh/download (9).jpg",
+      "sku": "CE-BR-004",
+      "category": "makup-bursh",
+      "categoryCode": "BR",
+      "title": "Makeup Brushes - Design CE-BR-004",
+      "isAutoTitle": true,
+      "image": "raw_data/makup-bursh/download%20%289%29.jpg",
+      "rawPath": "raw_data/makup-bursh/download (9).jpg"
+    },
+    {
+      "id": "makup-bursh/London Iconic🇬🇧🖤👑iconiccosmetic🍷makeup brushes🖤.jpg",
+      "sku": "CE-BR-005",
+      "category": "makup-bursh",
+      "categoryCode": "BR",
+      "title": "London Iconic iconiccosmetic makeup brushes",
+      "isAutoTitle": false,
+      "image": "raw_data/makup-bursh/London%20Iconic%F0%9F%87%AC%F0%9F%87%A7%F0%9F%96%A4%F0%9F%91%91iconiccosmetic%F0%9F%8D%B7makeup%20brushes%F0%9F%96%A4.jpg",
+      "rawPath": "raw_data/makup-bursh/London Iconic🇬🇧🖤👑iconiccosmetic🍷makeup brushes🖤.jpg"
+    },
+    {
+      "id": "makup-bursh/Nude nail paintspaints💖.jpg",
+      "sku": "CE-BR-006",
+      "category": "makup-bursh",
+      "categoryCode": "BR",
+      "title": "Nude nail paintspaints",
+      "isAutoTitle": false,
+      "image": "raw_data/makup-bursh/Nude%20nail%20paintspaints%F0%9F%92%96.jpg",
+      "rawPath": "raw_data/makup-bursh/Nude nail paintspaints💖.jpg"
+    },
+    {
+      "id": "makup-bursh/pellet.webp",
+      "sku": "CE-BR-007",
+      "category": "makup-bursh",
+      "categoryCode": "BR",
+      "title": "Pellet",
+      "isAutoTitle": false,
+      "image": "raw_data/makup-bursh/pellet.webp",
+      "rawPath": "raw_data/makup-bursh/pellet.webp"
+    },
+    {
+      "id": "makup-bursh/Sheglam blush.jpg",
+      "sku": "CE-BR-008",
+      "category": "makup-bursh",
+      "categoryCode": "BR",
+      "title": "Sheglam blush",
+      "isAutoTitle": false,
+      "image": "raw_data/makup-bursh/Sheglam%20blush.jpg",
+      "rawPath": "raw_data/makup-bursh/Sheglam blush.jpg"
     },
     {
       "id": "makup-powder/luxury-bridal-beauty-gift-makeup-set-coslane-original-imahpjhkbva3ju8q.jpeg",
