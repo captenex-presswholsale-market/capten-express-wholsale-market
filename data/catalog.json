@@ -1,7 +1,7 @@
 {
   "brand": "Capten Express Wholesale Market",
-  "generatedAt": "2026-11-30T07:31:54Z",
-  "totalProducts": 143,
+  "generatedAt": "2026-11-30T07:35:31Z",
+  "totalProducts": 180,
   "categories": [
     {
       "id": "bags",
@@ -13,6 +13,17 @@
         "bn": "লেডিস ব্যাগ ও ক্লাচ"
       },
       "count": 76
+    },
+    {
+      "id": "gale-ka-set",
+      "code": "GS",
+      "order": 4,
+      "names": {
+        "en": "Bridal Gale Ka Set",
+        "hi": "गले का सेट (ब्राइडल हार)",
+        "bn": "গলার সেট (ব্রাইডাল হার)"
+      },
+      "count": 37
     },
     {
       "id": "ear-rings",
@@ -1456,6 +1467,376 @@
       "isAutoTitle": false,
       "image": "raw_data/ear-rings/%F0%9F%8C%9F%20Gloss%20Gems%20Studio%20_%20Unlocking%20Your%20Ultimate%20Aesthetic%20%26%20Radiance_.webp",
       "rawPath": "raw_data/ear-rings/🌟 Gloss Gems Studio _ Unlocking Your Ultimate Aesthetic & Radiance_.webp"
+    },
+    {
+      "id": "gale-ka-set/-original-imahsr75cabszghs.jpeg",
+      "sku": "CE-GS-001",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Original Imahsr75cabszghs",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/-original-imahsr75cabszghs.jpeg",
+      "rawPath": "raw_data/gale-ka-set/-original-imahsr75cabszghs.jpeg"
+    },
+    {
+      "id": "gale-ka-set/-resized-original-imahfssf5jqtpaez.jpeg",
+      "sku": "CE-GS-002",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Resized",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/-resized-original-imahfssf5jqtpaez.jpeg",
+      "rawPath": "raw_data/gale-ka-set/-resized-original-imahfssf5jqtpaez.jpeg"
+    },
+    {
+      "id": "gale-ka-set/-resized-original-imahfssfbatqhy8c.jpeg",
+      "sku": "CE-GS-003",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Resized",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/-resized-original-imahfssfbatqhy8c.jpeg",
+      "rawPath": "raw_data/gale-ka-set/-resized-original-imahfssfbatqhy8c.jpeg"
+    },
+    {
+      "id": "gale-ka-set/-resized-original-imahhazghh65tegw.jpeg",
+      "sku": "CE-GS-004",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Resized",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/-resized-original-imahhazghh65tegw.jpeg",
+      "rawPath": "raw_data/gale-ka-set/-resized-original-imahhazghh65tegw.jpeg"
+    },
+    {
+      "id": "gale-ka-set/30c1eb71-106c-4d10-adcf-79d93dea771e.jpeg",
+      "sku": "CE-GS-005",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridal Gale Ka Set - Design CE-GS-005",
+      "isAutoTitle": true,
+      "image": "raw_data/gale-ka-set/30c1eb71-106c-4d10-adcf-79d93dea771e.jpeg",
+      "rawPath": "raw_data/gale-ka-set/30c1eb71-106c-4d10-adcf-79d93dea771e.jpeg"
+    },
+    {
+      "id": "gale-ka-set/4fad68bb-d3ac-4b3b-999b-93ceaaaab50d.jpeg",
+      "sku": "CE-GS-006",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridal Gale Ka Set - Design CE-GS-006",
+      "isAutoTitle": true,
+      "image": "raw_data/gale-ka-set/4fad68bb-d3ac-4b3b-999b-93ceaaaab50d.jpeg",
+      "rawPath": "raw_data/gale-ka-set/4fad68bb-d3ac-4b3b-999b-93ceaaaab50d.jpeg"
+    },
+    {
+      "id": "gale-ka-set/50 Times Jewelry Pieces Were So Beautiful They Just Had To Be Shared On This Dedicated Online Page.webp",
+      "sku": "CE-GS-007",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "50 Times Jewelry Pieces Were So Beautiful They Just Had To Be",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/50%20Times%20Jewelry%20Pieces%20Were%20So%20Beautiful%20They%20Just%20Had%20To%20Be%20Shared%20On%20This%20Dedicated%20Online%20Page.webp",
+      "rawPath": "raw_data/gale-ka-set/50 Times Jewelry Pieces Were So Beautiful They Just Had To Be Shared On This Dedicated Online Page.webp"
+    },
+    {
+      "id": "gale-ka-set/51a612e3-fb8c-49ba-833e-66856982bd2d.jpeg",
+      "sku": "CE-GS-008",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridal Gale Ka Set - Design CE-GS-008",
+      "isAutoTitle": true,
+      "image": "raw_data/gale-ka-set/51a612e3-fb8c-49ba-833e-66856982bd2d.jpeg",
+      "rawPath": "raw_data/gale-ka-set/51a612e3-fb8c-49ba-833e-66856982bd2d.jpeg"
+    },
+    {
+      "id": "gale-ka-set/606-necklace-earring-maang-tikka-nose-ring-set-shiv-shakti-resized-original-imagzzrdwrqqtvby.jpeg",
+      "sku": "CE-GS-009",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "606 Necklace Earring Maang Tikka Nose Ring Set Shiv Shakti",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/606-necklace-earring-maang-tikka-nose-ring-set-shiv-shakti-resized-original-imagzzrdwrqqtvby.jpeg",
+      "rawPath": "raw_data/gale-ka-set/606-necklace-earring-maang-tikka-nose-ring-set-shiv-shakti-resized-original-imagzzrdwrqqtvby.jpeg"
+    },
+    {
+      "id": "gale-ka-set/84c03ac4-3fee-4e47-b99d-182081a2461b.jpeg",
+      "sku": "CE-GS-010",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridal Gale Ka Set - Design CE-GS-010",
+      "isAutoTitle": true,
+      "image": "raw_data/gale-ka-set/84c03ac4-3fee-4e47-b99d-182081a2461b.jpeg",
+      "rawPath": "raw_data/gale-ka-set/84c03ac4-3fee-4e47-b99d-182081a2461b.jpeg"
+    },
+    {
+      "id": "gale-ka-set/8d05a0cd-0193-49fb-8cae-22003cb8fb6b.jpeg",
+      "sku": "CE-GS-011",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridal Gale Ka Set - Design CE-GS-011",
+      "isAutoTitle": true,
+      "image": "raw_data/gale-ka-set/8d05a0cd-0193-49fb-8cae-22003cb8fb6b.jpeg",
+      "rawPath": "raw_data/gale-ka-set/8d05a0cd-0193-49fb-8cae-22003cb8fb6b.jpeg"
+    },
+    {
+      "id": "gale-ka-set/ab31a5df-895a-487f-8cd9-b78b42b95a36.jpeg",
+      "sku": "CE-GS-012",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridal Gale Ka Set - Design CE-GS-012",
+      "isAutoTitle": true,
+      "image": "raw_data/gale-ka-set/ab31a5df-895a-487f-8cd9-b78b42b95a36.jpeg",
+      "rawPath": "raw_data/gale-ka-set/ab31a5df-895a-487f-8cd9-b78b42b95a36.jpeg"
+    },
+    {
+      "id": "gale-ka-set/b576e793-5a7b-4070-b3f4-97dba688b206.jpeg",
+      "sku": "CE-GS-013",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridal Gale Ka Set - Design CE-GS-013",
+      "isAutoTitle": true,
+      "image": "raw_data/gale-ka-set/b576e793-5a7b-4070-b3f4-97dba688b206.jpeg",
+      "rawPath": "raw_data/gale-ka-set/b576e793-5a7b-4070-b3f4-97dba688b206.jpeg"
+    },
+    {
+      "id": "gale-ka-set/beautiful bridal jewellery set 📿❤️.jpg",
+      "sku": "CE-GS-014",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Beautiful Bridal Jewellery Set",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/beautiful%20bridal%20jewellery%20set%20%F0%9F%93%BF%E2%9D%A4%EF%B8%8F.jpg",
+      "rawPath": "raw_data/gale-ka-set/beautiful bridal jewellery set 📿❤️.jpg"
+    },
+    {
+      "id": "gale-ka-set/beautiful Charming necklace.jpeg",
+      "sku": "CE-GS-015",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "beautiful Charming necklace",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/beautiful%20Charming%20necklace.jpeg",
+      "rawPath": "raw_data/gale-ka-set/beautiful Charming necklace.jpeg"
+    },
+    {
+      "id": "gale-ka-set/bridaljewellery pinkjewellery.jpg",
+      "sku": "CE-GS-016",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridaljewellery Pinkjewellery",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/bridaljewellery%20pinkjewellery.jpg",
+      "rawPath": "raw_data/gale-ka-set/bridaljewellery pinkjewellery.jpg"
+    },
+    {
+      "id": "gale-ka-set/cdad9e62-da10-4e76-9714-04b64e307f53.jpeg",
+      "sku": "CE-GS-017",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridal Gale Ka Set - Design CE-GS-017",
+      "isAutoTitle": true,
+      "image": "raw_data/gale-ka-set/cdad9e62-da10-4e76-9714-04b64e307f53.jpeg",
+      "rawPath": "raw_data/gale-ka-set/cdad9e62-da10-4e76-9714-04b64e307f53.jpeg"
+    },
+    {
+      "id": "gale-ka-set/cjds0101-candy-jewellers-resized-original-imafh24wapks6v9e.jpeg",
+      "sku": "CE-GS-018",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Cjds0101 Candy Jewellers",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/cjds0101-candy-jewellers-resized-original-imafh24wapks6v9e.jpeg",
+      "rawPath": "raw_data/gale-ka-set/cjds0101-candy-jewellers-resized-original-imafh24wapks6v9e.jpeg"
+    },
+    {
+      "id": "gale-ka-set/cjds0110-candy-jewellers-original-imafgdp42hzhjerx.jpeg",
+      "sku": "CE-GS-019",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Cjds0110 Candy Jewellers",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/cjds0110-candy-jewellers-original-imafgdp42hzhjerx.jpeg",
+      "rawPath": "raw_data/gale-ka-set/cjds0110-candy-jewellers-original-imafgdp42hzhjerx.jpeg"
+    },
+    {
+      "id": "gale-ka-set/cjds0110-candy-jewellers-original-imafgdp76xpkfhas.jpeg",
+      "sku": "CE-GS-020",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Cjds0110 Candy Jewellers",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/cjds0110-candy-jewellers-original-imafgdp76xpkfhas.jpeg",
+      "rawPath": "raw_data/gale-ka-set/cjds0110-candy-jewellers-original-imafgdp76xpkfhas.jpeg"
+    },
+    {
+      "id": "gale-ka-set/d482eebd-d185-4b96-a382-af18da1c16d8.jpeg",
+      "sku": "CE-GS-021",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridal Gale Ka Set - Design CE-GS-021",
+      "isAutoTitle": true,
+      "image": "raw_data/gale-ka-set/d482eebd-d185-4b96-a382-af18da1c16d8.jpeg",
+      "rawPath": "raw_data/gale-ka-set/d482eebd-d185-4b96-a382-af18da1c16d8.jpeg"
+    },
+    {
+      "id": "gale-ka-set/Dazzling diamond overload from @hazoorilaljewellers.jpeg",
+      "sku": "CE-GS-022",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Dazzling diamond overload from @hazoorilaljewellers",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/Dazzling%20diamond%20overload%20from%20%40hazoorilaljewellers.jpeg",
+      "rawPath": "raw_data/gale-ka-set/Dazzling diamond overload from @hazoorilaljewellers.jpeg"
+    },
+    {
+      "id": "gale-ka-set/download (31).webp",
+      "sku": "CE-GS-023",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridal Gale Ka Set - Design CE-GS-023",
+      "isAutoTitle": true,
+      "image": "raw_data/gale-ka-set/download%20%2831%29.webp",
+      "rawPath": "raw_data/gale-ka-set/download (31).webp"
+    },
+    {
+      "id": "gale-ka-set/download.jpeg",
+      "sku": "CE-GS-024",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridal Gale Ka Set - Design CE-GS-024",
+      "isAutoTitle": true,
+      "image": "raw_data/gale-ka-set/download.jpeg",
+      "rawPath": "raw_data/gale-ka-set/download.jpeg"
+    },
+    {
+      "id": "gale-ka-set/e08ce8d6-d66b-4864-abd8-5ab223cdd988.jpeg",
+      "sku": "CE-GS-025",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Bridal Gale Ka Set - Design CE-GS-025",
+      "isAutoTitle": true,
+      "image": "raw_data/gale-ka-set/e08ce8d6-d66b-4864-abd8-5ab223cdd988.jpeg",
+      "rawPath": "raw_data/gale-ka-set/e08ce8d6-d66b-4864-abd8-5ab223cdd988.jpeg"
+    },
+    {
+      "id": "gale-ka-set/Emerald Green Bridal Jewelry _ Royal Gold Kundan Jhumka Set.jpeg",
+      "sku": "CE-GS-026",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Emerald Green Bridal Jewelry Royal Gold Kundan Jhumka Set",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/Emerald%20Green%20Bridal%20Jewelry%20_%20Royal%20Gold%20Kundan%20Jhumka%20Set.jpeg",
+      "rawPath": "raw_data/gale-ka-set/Emerald Green Bridal Jewelry _ Royal Gold Kundan Jhumka Set.jpeg"
+    },
+    {
+      "id": "gale-ka-set/Emerald Green Kundan & Pearl Bridal Jewelry Set.jpeg",
+      "sku": "CE-GS-027",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Emerald Green Kundan & Pearl Bridal Jewelry Set",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/Emerald%20Green%20Kundan%20%26%20Pearl%20Bridal%20Jewelry%20Set.jpeg",
+      "rawPath": "raw_data/gale-ka-set/Emerald Green Kundan & Pearl Bridal Jewelry Set.jpeg"
+    },
+    {
+      "id": "gale-ka-set/For 2026 brides.webp",
+      "sku": "CE-GS-028",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "For 2026 brides",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/For%202026%20brides.webp",
+      "rawPath": "raw_data/gale-ka-set/For 2026 brides.webp"
+    },
+    {
+      "id": "gale-ka-set/Luxury Emerald Bridal Necklace Set _ Elegant Gold & Pearl Wedding Jewellery.jpeg",
+      "sku": "CE-GS-029",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Luxury Emerald Bridal Necklace Set Elegant Gold & Pearl Wedding",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/Luxury%20Emerald%20Bridal%20Necklace%20Set%20_%20Elegant%20Gold%20%26%20Pearl%20Wedding%20Jewellery.jpeg",
+      "rawPath": "raw_data/gale-ka-set/Luxury Emerald Bridal Necklace Set _ Elegant Gold & Pearl Wedding Jewellery.jpeg"
+    },
+    {
+      "id": "gale-ka-set/na-na-1-ur-7701-a-keymax-original-imahpbjt6asphjg7.jpeg",
+      "sku": "CE-GS-030",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Na Na 1 Ur 7701 A Keymax",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/na-na-1-ur-7701-a-keymax-original-imahpbjt6asphjg7.jpeg",
+      "rawPath": "raw_data/gale-ka-set/na-na-1-ur-7701-a-keymax-original-imahpbjt6asphjg7.jpeg"
+    },
+    {
+      "id": "gale-ka-set/na-na-4-663-shiv-shakti-jewellers-original-imahg2rrgeydm7jk.jpeg",
+      "sku": "CE-GS-031",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Na Na 4 663 Shiv Shakti Jewellers",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/na-na-4-663-shiv-shakti-jewellers-original-imahg2rrgeydm7jk.jpeg",
+      "rawPath": "raw_data/gale-ka-set/na-na-4-663-shiv-shakti-jewellers-original-imahg2rrgeydm7jk.jpeg"
+    },
+    {
+      "id": "gale-ka-set/plastic-na-1-5986-bridal-set-chigold-original-imahymrnhacyg6qz.jpeg",
+      "sku": "CE-GS-032",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Plastic Na 1 5986 Bridal Set Chigold",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/plastic-na-1-5986-bridal-set-chigold-original-imahymrnhacyg6qz.jpeg",
+      "rawPath": "raw_data/gale-ka-set/plastic-na-1-5986-bridal-set-chigold-original-imahymrnhacyg6qz.jpeg"
+    },
+    {
+      "id": "gale-ka-set/plastic-na-1-5986-bridal-set-chigold-original-imahymrnhfe2uafh.jpeg",
+      "sku": "CE-GS-033",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Plastic Na 1 5986 Bridal Set Chigold",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/plastic-na-1-5986-bridal-set-chigold-original-imahymrnhfe2uafh.jpeg",
+      "rawPath": "raw_data/gale-ka-set/plastic-na-1-5986-bridal-set-chigold-original-imahymrnhfe2uafh.jpeg"
+    },
+    {
+      "id": "gale-ka-set/plastic-na-1-sh0000000006478-ethnicking-original-imahehkjhztvan2g.jpeg",
+      "sku": "CE-GS-034",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Plastic Na 1 Sh0000000006478 Ethnicking",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/plastic-na-1-sh0000000006478-ethnicking-original-imahehkjhztvan2g.jpeg",
+      "rawPath": "raw_data/gale-ka-set/plastic-na-1-sh0000000006478-ethnicking-original-imahehkjhztvan2g.jpeg"
+    },
+    {
+      "id": "gale-ka-set/Red Ruby Bridal Necklace Set 2026 Diamond chocker Set for wedding and bridal.jpeg",
+      "sku": "CE-GS-035",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Red Ruby Bridal Necklace Set 2026 Diamond chocker Set for",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/Red%20Ruby%20Bridal%20Necklace%20Set%202026%20Diamond%20chocker%20Set%20for%20wedding%20and%20bridal.jpeg",
+      "rawPath": "raw_data/gale-ka-set/Red Ruby Bridal Necklace Set 2026 Diamond chocker Set for wedding and bridal.jpeg"
+    },
+    {
+      "id": "gale-ka-set/Royal Emerald & Diamond Gold Bridal Jewelry Set.jpeg",
+      "sku": "CE-GS-036",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Royal Emerald & Diamond Gold Bridal Jewelry Set",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/Royal%20Emerald%20%26%20Diamond%20Gold%20Bridal%20Jewelry%20Set.jpeg",
+      "rawPath": "raw_data/gale-ka-set/Royal Emerald & Diamond Gold Bridal Jewelry Set.jpeg"
+    },
+    {
+      "id": "gale-ka-set/✨ Royal Ruby & Emerald Pearl Bridal Jewellery Set _ Luxury Traditional Necklace Collection ❤️💚.jpeg",
+      "sku": "CE-GS-037",
+      "category": "gale-ka-set",
+      "categoryCode": "GS",
+      "title": "Royal Ruby & Emerald Pearl Bridal Jewellery Set Luxury",
+      "isAutoTitle": false,
+      "image": "raw_data/gale-ka-set/%E2%9C%A8%20Royal%20Ruby%20%26%20Emerald%20Pearl%20Bridal%20Jewellery%20Set%20_%20Luxury%20Traditional%20Necklace%20Collection%20%E2%9D%A4%EF%B8%8F%F0%9F%92%9A.jpeg",
+      "rawPath": "raw_data/gale-ka-set/✨ Royal Ruby & Emerald Pearl Bridal Jewellery Set _ Luxury Traditional Necklace Collection ❤️💚.jpeg"
     }
   ]
 }
