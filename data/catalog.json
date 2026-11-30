@@ -1,7 +1,7 @@
 {
   "brand": "Capten Express Wholesale Market",
-  "generatedAt": "2026-11-30T07:26:23Z",
-  "totalProducts": 76,
+  "generatedAt": "2026-11-30T07:31:54Z",
+  "totalProducts": 143,
   "categories": [
     {
       "id": "bags",
@@ -13,6 +13,17 @@
         "bn": "লেডিস ব্যাগ ও ক্লাচ"
       },
       "count": 76
+    },
+    {
+      "id": "ear-rings",
+      "code": "ER",
+      "order": 5,
+      "names": {
+        "en": "Earrings & Jhumkas",
+        "hi": "इयररिंग्स और झुमका",
+        "bn": "কানের দুল ও ঝুমকা"
+      },
+      "count": 67
     }
   ],
   "items": [
@@ -775,6 +786,676 @@
       "isAutoTitle": true,
       "image": "raw_data/bags/%D0%A1%D1%83%D0%BC%D0%BA%D0%B0.jpeg",
       "rawPath": "raw_data/bags/Сумка.jpeg"
+    },
+    {
+      "id": "ear-rings/Andkiss Faux Pearl Drop Earrings.jpg",
+      "sku": "CE-ER-001",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Andkiss Faux Pearl Drop Earrings",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Andkiss%20Faux%20Pearl%20Drop%20Earrings.jpg",
+      "rawPath": "raw_data/ear-rings/Andkiss Faux Pearl Drop Earrings.jpg"
+    },
+    {
+      "id": "ear-rings/artificial jewelry_.webp",
+      "sku": "CE-ER-002",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Artificial Jewelry",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/artificial%20jewelry_.webp",
+      "rawPath": "raw_data/ear-rings/artificial jewelry_.webp"
+    },
+    {
+      "id": "ear-rings/Beautiful Earing For Women.jpg",
+      "sku": "CE-ER-003",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Beautiful Earing For Women",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Beautiful%20Earing%20For%20Women.jpg",
+      "rawPath": "raw_data/ear-rings/Beautiful Earing For Women.jpg"
+    },
+    {
+      "id": "ear-rings/beautiful earing 🦻❤️.jpg",
+      "sku": "CE-ER-004",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Beautiful Earing",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/beautiful%20earing%20%F0%9F%A6%BB%E2%9D%A4%EF%B8%8F.jpg",
+      "rawPath": "raw_data/ear-rings/beautiful earing 🦻❤️.jpg"
+    },
+    {
+      "id": "ear-rings/Beautiful earrings 🌷✨❤️_🔥.jpg",
+      "sku": "CE-ER-005",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Beautiful earrings",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Beautiful%20earrings%20%F0%9F%8C%B7%E2%9C%A8%E2%9D%A4%EF%B8%8F_%F0%9F%94%A5.jpg",
+      "rawPath": "raw_data/ear-rings/Beautiful earrings 🌷✨❤️_🔥.jpg"
+    },
+    {
+      "id": "ear-rings/Bridal jewellery (1).jpg",
+      "sku": "CE-ER-006",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Bridal jewellery",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Bridal%20jewellery%20%281%29.jpg",
+      "rawPath": "raw_data/ear-rings/Bridal jewellery (1).jpg"
+    },
+    {
+      "id": "ear-rings/Bridal jewellery.jpg",
+      "sku": "CE-ER-007",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Bridal jewellery",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Bridal%20jewellery.jpg",
+      "rawPath": "raw_data/ear-rings/Bridal jewellery.jpg"
+    },
+    {
+      "id": "ear-rings/download (1).jpg",
+      "sku": "CE-ER-008",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-008",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%281%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (1).jpg"
+    },
+    {
+      "id": "ear-rings/download (10).jpg",
+      "sku": "CE-ER-009",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-009",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2810%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (10).jpg"
+    },
+    {
+      "id": "ear-rings/download (11).jpg",
+      "sku": "CE-ER-010",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-010",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2811%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (11).jpg"
+    },
+    {
+      "id": "ear-rings/download (12).jpg",
+      "sku": "CE-ER-011",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-011",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2812%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (12).jpg"
+    },
+    {
+      "id": "ear-rings/download (13).jpg",
+      "sku": "CE-ER-012",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-012",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2813%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (13).jpg"
+    },
+    {
+      "id": "ear-rings/download (14).jpg",
+      "sku": "CE-ER-013",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-013",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2814%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (14).jpg"
+    },
+    {
+      "id": "ear-rings/download (15).jpg",
+      "sku": "CE-ER-014",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-014",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2815%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (15).jpg"
+    },
+    {
+      "id": "ear-rings/download (16).jpg",
+      "sku": "CE-ER-015",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-015",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2816%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (16).jpg"
+    },
+    {
+      "id": "ear-rings/download (17).jpg",
+      "sku": "CE-ER-016",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-016",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2817%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (17).jpg"
+    },
+    {
+      "id": "ear-rings/download (18).jpg",
+      "sku": "CE-ER-017",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-017",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2818%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (18).jpg"
+    },
+    {
+      "id": "ear-rings/download (19).jpg",
+      "sku": "CE-ER-018",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-018",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2819%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (19).jpg"
+    },
+    {
+      "id": "ear-rings/download (2).jpg",
+      "sku": "CE-ER-019",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-019",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%282%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (2).jpg"
+    },
+    {
+      "id": "ear-rings/download (20).jpg",
+      "sku": "CE-ER-020",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-020",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2820%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (20).jpg"
+    },
+    {
+      "id": "ear-rings/download (21).jpg",
+      "sku": "CE-ER-021",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-021",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2821%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (21).jpg"
+    },
+    {
+      "id": "ear-rings/download (22).jpg",
+      "sku": "CE-ER-022",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-022",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2822%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (22).jpg"
+    },
+    {
+      "id": "ear-rings/download (23).jpg",
+      "sku": "CE-ER-023",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-023",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2823%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (23).jpg"
+    },
+    {
+      "id": "ear-rings/download (24).jpg",
+      "sku": "CE-ER-024",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-024",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2824%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (24).jpg"
+    },
+    {
+      "id": "ear-rings/download (25).jpg",
+      "sku": "CE-ER-025",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-025",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2825%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (25).jpg"
+    },
+    {
+      "id": "ear-rings/download (26).jpg",
+      "sku": "CE-ER-026",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-026",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2826%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (26).jpg"
+    },
+    {
+      "id": "ear-rings/download (27).jpg",
+      "sku": "CE-ER-027",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-027",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2827%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (27).jpg"
+    },
+    {
+      "id": "ear-rings/download (28).jpg",
+      "sku": "CE-ER-028",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-028",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2828%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (28).jpg"
+    },
+    {
+      "id": "ear-rings/download (29).jpg",
+      "sku": "CE-ER-029",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-029",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2829%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (29).jpg"
+    },
+    {
+      "id": "ear-rings/download (3).jpg",
+      "sku": "CE-ER-030",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-030",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%283%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (3).jpg"
+    },
+    {
+      "id": "ear-rings/download (30).jpg",
+      "sku": "CE-ER-031",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-031",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%2830%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (30).jpg"
+    },
+    {
+      "id": "ear-rings/download (4).jpg",
+      "sku": "CE-ER-032",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-032",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%284%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (4).jpg"
+    },
+    {
+      "id": "ear-rings/download (5).jpg",
+      "sku": "CE-ER-033",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-033",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%285%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (5).jpg"
+    },
+    {
+      "id": "ear-rings/download (6).jpg",
+      "sku": "CE-ER-034",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-034",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%286%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (6).jpg"
+    },
+    {
+      "id": "ear-rings/download (7).jpg",
+      "sku": "CE-ER-035",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-035",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%287%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (7).jpg"
+    },
+    {
+      "id": "ear-rings/download (8).jpg",
+      "sku": "CE-ER-036",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-036",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%288%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (8).jpg"
+    },
+    {
+      "id": "ear-rings/download (9).jpg",
+      "sku": "CE-ER-037",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-037",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download%20%289%29.jpg",
+      "rawPath": "raw_data/ear-rings/download (9).jpg"
+    },
+    {
+      "id": "ear-rings/download.webp",
+      "sku": "CE-ER-038",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-038",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/download.webp",
+      "rawPath": "raw_data/ear-rings/download.webp"
+    },
+    {
+      "id": "ear-rings/Ear rings.jpg",
+      "sku": "CE-ER-039",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Ear rings",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Ear%20rings.jpg",
+      "rawPath": "raw_data/ear-rings/Ear rings.jpg"
+    },
+    {
+      "id": "ear-rings/Elegant Pink Pearl Chandelier Earrings.webp",
+      "sku": "CE-ER-040",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Elegant Pink Pearl Chandelier Earrings",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Elegant%20Pink%20Pearl%20Chandelier%20Earrings.webp",
+      "rawPath": "raw_data/ear-rings/Elegant Pink Pearl Chandelier Earrings.webp"
+    },
+    {
+      "id": "ear-rings/Emerald Green Kundan Chandbali Earrings.jpg",
+      "sku": "CE-ER-041",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Emerald Green Kundan Chandbali Earrings",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Emerald%20Green%20Kundan%20Chandbali%20Earrings.jpg",
+      "rawPath": "raw_data/ear-rings/Emerald Green Kundan Chandbali Earrings.jpg"
+    },
+    {
+      "id": "ear-rings/Ethnic mor pankh earrings.jpg",
+      "sku": "CE-ER-042",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Ethnic mor pankh earrings",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Ethnic%20mor%20pankh%20earrings.jpg",
+      "rawPath": "raw_data/ear-rings/Ethnic mor pankh earrings.jpg"
+    },
+    {
+      "id": "ear-rings/EXquisite pair of earrings - AI (1).webp",
+      "sku": "CE-ER-043",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "EXquisite pair of earrings AI",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/EXquisite%20pair%20of%20earrings%20-%20AI%20%281%29.webp",
+      "rawPath": "raw_data/ear-rings/EXquisite pair of earrings - AI (1).webp"
+    },
+    {
+      "id": "ear-rings/EXquisite pair of earrings - AI.webp",
+      "sku": "CE-ER-044",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "EXquisite pair of earrings AI",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/EXquisite%20pair%20of%20earrings%20-%20AI.webp",
+      "rawPath": "raw_data/ear-rings/EXquisite pair of earrings - AI.webp"
+    },
+    {
+      "id": "ear-rings/For sale.jpg",
+      "sku": "CE-ER-045",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "For sale",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/For%20sale.jpg",
+      "rawPath": "raw_data/ear-rings/For sale.jpg"
+    },
+    {
+      "id": "ear-rings/Heavy jhumkas🎀.jpg",
+      "sku": "CE-ER-046",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Heavy jhumkas",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Heavy%20jhumkas%F0%9F%8E%80.jpg",
+      "rawPath": "raw_data/ear-rings/Heavy jhumkas🎀.jpg"
+    },
+    {
+      "id": "ear-rings/jhumka 🩷🫶.jpg",
+      "sku": "CE-ER-047",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Jhumka",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/jhumka%20%F0%9F%A9%B7%F0%9F%AB%B6.jpg",
+      "rawPath": "raw_data/ear-rings/jhumka 🩷🫶.jpg"
+    },
+    {
+      "id": "ear-rings/kamiri jumke 👌🏻.jpg",
+      "sku": "CE-ER-048",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Kamiri Jumke",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/kamiri%20jumke%20%F0%9F%91%8C%F0%9F%8F%BB.jpg",
+      "rawPath": "raw_data/ear-rings/kamiri jumke 👌🏻.jpg"
+    },
+    {
+      "id": "ear-rings/kashmiri earings (1).jpg",
+      "sku": "CE-ER-049",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Kashmiri Earings",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/kashmiri%20earings%20%281%29.jpg",
+      "rawPath": "raw_data/ear-rings/kashmiri earings (1).jpg"
+    },
+    {
+      "id": "ear-rings/kashmiri earings.jpg",
+      "sku": "CE-ER-050",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Kashmiri Earings",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/kashmiri%20earings.jpg",
+      "rawPath": "raw_data/ear-rings/kashmiri earings.jpg"
+    },
+    {
+      "id": "ear-rings/kundan pink pearl earrings 💗.webp",
+      "sku": "CE-ER-051",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Kundan Pink Pearl Earrings",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/kundan%20pink%20pearl%20earrings%20%F0%9F%92%97.webp",
+      "rawPath": "raw_data/ear-rings/kundan pink pearl earrings 💗.webp"
+    },
+    {
+      "id": "ear-rings/long beautiful earing for women.jpg",
+      "sku": "CE-ER-052",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Long Beautiful Earing For Women",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/long%20beautiful%20earing%20for%20women.jpg",
+      "rawPath": "raw_data/ear-rings/long beautiful earing for women.jpg"
+    },
+    {
+      "id": "ear-rings/Lotus pattern inspired earrings.jpg",
+      "sku": "CE-ER-053",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Lotus pattern inspired earrings",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Lotus%20pattern%20inspired%20earrings.jpg",
+      "rawPath": "raw_data/ear-rings/Lotus pattern inspired earrings.jpg"
+    },
+    {
+      "id": "ear-rings/Meenakari chandbaali earrings with jhumki danglers.jpg",
+      "sku": "CE-ER-054",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Meenakari chandbaali earrings with jhumki danglers",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Meenakari%20chandbaali%20earrings%20with%20jhumki%20danglers.jpg",
+      "rawPath": "raw_data/ear-rings/Meenakari chandbaali earrings with jhumki danglers.jpg"
+    },
+    {
+      "id": "ear-rings/MRENAKARI JEWELLERY.jpg",
+      "sku": "CE-ER-055",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Mrenakari Jewellery",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/MRENAKARI%20JEWELLERY.jpg",
+      "rawPath": "raw_data/ear-rings/MRENAKARI JEWELLERY.jpg"
+    },
+    {
+      "id": "ear-rings/order on whatsapp.jpg",
+      "sku": "CE-ER-056",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Order On Whatsapp",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/order%20on%20whatsapp.jpg",
+      "rawPath": "raw_data/ear-rings/order on whatsapp.jpg"
+    },
+    {
+      "id": "ear-rings/Pink Stone Chandbali Earrings for Women _ Traditional.jpg",
+      "sku": "CE-ER-057",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Pink Stone Chandbali Earrings for Women Traditional",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Pink%20Stone%20Chandbali%20Earrings%20for%20Women%20_%20Traditional.jpg",
+      "rawPath": "raw_data/ear-rings/Pink Stone Chandbali Earrings for Women _ Traditional.jpg"
+    },
+    {
+      "id": "ear-rings/Royal Bridal Jhumka Earrings _ Kundan Polki Pearl Wedding Earrings.jpg",
+      "sku": "CE-ER-058",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Royal Bridal Jhumka Earrings Kundan Polki Pearl Wedding Earrings",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Royal%20Bridal%20Jhumka%20Earrings%20_%20Kundan%20Polki%20Pearl%20Wedding%20Earrings.jpg",
+      "rawPath": "raw_data/ear-rings/Royal Bridal Jhumka Earrings _ Kundan Polki Pearl Wedding Earrings.jpg"
+    },
+    {
+      "id": "ear-rings/royal green stone jhumka earring 🦻💖.jpg",
+      "sku": "CE-ER-059",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Royal Green Stone Jhumka Earring",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/royal%20green%20stone%20jhumka%20earring%20%F0%9F%A6%BB%F0%9F%92%96.jpg",
+      "rawPath": "raw_data/ear-rings/royal green stone jhumka earring 🦻💖.jpg"
+    },
+    {
+      "id": "ear-rings/Royal Peacock Kundan Jhumka Earrings with Emeralds, Rubies & Pearls _ Regal Indian Bridal Jewellery.jpg",
+      "sku": "CE-ER-060",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Royal Peacock Kundan Jhumka Earrings with Emeralds, Rubies &",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Royal%20Peacock%20Kundan%20Jhumka%20Earrings%20with%20Emeralds%2C%20Rubies%20%26%20Pearls%20_%20Regal%20Indian%20Bridal%20Jewellery.jpg",
+      "rawPath": "raw_data/ear-rings/Royal Peacock Kundan Jhumka Earrings with Emeralds, Rubies & Pearls _ Regal Indian Bridal Jewellery.jpg"
+    },
+    {
+      "id": "ear-rings/Traditional Indian Wedding Jhumka – Royal Heritage Design.jpg",
+      "sku": "CE-ER-061",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Traditional Indian Wedding Jhumka Royal Heritage Design",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/Traditional%20Indian%20Wedding%20Jhumka%20%E2%80%93%20Royal%20Heritage%20Design.jpg",
+      "rawPath": "raw_data/ear-rings/Traditional Indian Wedding Jhumka – Royal Heritage Design.jpg"
+    },
+    {
+      "id": "ear-rings/traditional jumka earrings.jpg",
+      "sku": "CE-ER-062",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Traditional Jumka Earrings",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/traditional%20jumka%20earrings.jpg",
+      "rawPath": "raw_data/ear-rings/traditional jumka earrings.jpg"
+    },
+    {
+      "id": "ear-rings/traditional 💝 ethnic blue diamond stone jhumkas for festivals.jpg",
+      "sku": "CE-ER-063",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Traditional Ethnic Blue Diamond Stone Jhumkas For Festivals",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/traditional%20%F0%9F%92%9D%20ethnic%20blue%20diamond%20stone%20jhumkas%20for%20festivals.jpg",
+      "rawPath": "raw_data/ear-rings/traditional 💝 ethnic blue diamond stone jhumkas for festivals.jpg"
+    },
+    {
+      "id": "ear-rings/VatPurnima Special Traditional Pearl Jhumar Earrings _ Royal Maharashtrian Jewelry Look 2026 ✨.jpg",
+      "sku": "CE-ER-064",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "VatPurnima Special Traditional Pearl Jhumar Earrings Royal",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/VatPurnima%20Special%20Traditional%20Pearl%20Jhumar%20Earrings%20_%20Royal%20Maharashtrian%20Jewelry%20Look%202026%20%E2%9C%A8.jpg",
+      "rawPath": "raw_data/ear-rings/VatPurnima Special Traditional Pearl Jhumar Earrings _ Royal Maharashtrian Jewelry Look 2026 ✨.jpg"
+    },
+    {
+      "id": "ear-rings/𝒋𝒉𝒖𝒎𝒌𝒂.jpg",
+      "sku": "CE-ER-065",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Earrings - Design CE-ER-065",
+      "isAutoTitle": true,
+      "image": "raw_data/ear-rings/%F0%9D%92%8B%F0%9D%92%89%F0%9D%92%96%F0%9D%92%8E%F0%9D%92%8C%F0%9D%92%82.jpg",
+      "rawPath": "raw_data/ear-rings/𝒋𝒉𝒖𝒎𝒌𝒂.jpg"
+    },
+    {
+      "id": "ear-rings/🌟 Gloss Gems Studio _ Unlocking Your Ultimate Aesthetic & Radiance_ (1).webp",
+      "sku": "CE-ER-066",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Gloss Gems Studio Unlocking Your Ultimate Aesthetic & Radiance",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/%F0%9F%8C%9F%20Gloss%20Gems%20Studio%20_%20Unlocking%20Your%20Ultimate%20Aesthetic%20%26%20Radiance_%20%281%29.webp",
+      "rawPath": "raw_data/ear-rings/🌟 Gloss Gems Studio _ Unlocking Your Ultimate Aesthetic & Radiance_ (1).webp"
+    },
+    {
+      "id": "ear-rings/🌟 Gloss Gems Studio _ Unlocking Your Ultimate Aesthetic & Radiance_.webp",
+      "sku": "CE-ER-067",
+      "category": "ear-rings",
+      "categoryCode": "ER",
+      "title": "Gloss Gems Studio Unlocking Your Ultimate Aesthetic & Radiance",
+      "isAutoTitle": false,
+      "image": "raw_data/ear-rings/%F0%9F%8C%9F%20Gloss%20Gems%20Studio%20_%20Unlocking%20Your%20Ultimate%20Aesthetic%20%26%20Radiance_.webp",
+      "rawPath": "raw_data/ear-rings/🌟 Gloss Gems Studio _ Unlocking Your Ultimate Aesthetic & Radiance_.webp"
     }
   ]
 }
