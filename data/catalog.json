@@ -1,7 +1,7 @@
 {
   "brand": "Capten Express Wholesale Market",
-  "generatedAt": "2026-11-30T14:56:12Z",
-  "totalProducts": 302,
+  "generatedAt": "2026-11-30T15:02:37Z",
+  "totalProducts": 301,
   "categories": [
     {
       "id": "bags",
@@ -12,7 +12,7 @@
         "hi": "लेडीज बैग और क्लच",
         "bn": "লেডিস ব্যাগ ও ক্লাচ"
       },
-      "count": 77
+      "count": 76
     },
     {
       "id": "dulhan-churi",
@@ -156,128 +156,118 @@
       "rawPath": "raw_data/bags/-original-imahfzzt3ttu9afm.jpeg"
     },
     {
-      "id": "bags/-original-imahfzztchfkzuyr.jpeg",
+      "id": "bags/1b334157-0f9a-45f5-996a-8143d787364f.jpeg",
       "sku": "CE-BG-005",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Original Imahfzztchfkzuyr",
-      "isAutoTitle": false,
-      "image": "raw_data/bags/-original-imahfzztchfkzuyr.jpeg",
-      "rawPath": "raw_data/bags/-original-imahfzztchfkzuyr.jpeg"
-    },
-    {
-      "id": "bags/1b334157-0f9a-45f5-996a-8143d787364f.jpeg",
-      "sku": "CE-BG-006",
-      "category": "bags",
-      "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-006",
+      "title": "Ladies Bags - Design CE-BG-005",
       "isAutoTitle": true,
       "image": "raw_data/bags/1b334157-0f9a-45f5-996a-8143d787364f.jpeg",
       "rawPath": "raw_data/bags/1b334157-0f9a-45f5-996a-8143d787364f.jpeg"
     },
     {
       "id": "bags/1ddaa17a-8fc9-4786-a1ca-816a735e85d4.jpeg",
-      "sku": "CE-BG-007",
+      "sku": "CE-BG-006",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-007",
+      "title": "Ladies Bags - Design CE-BG-006",
       "isAutoTitle": true,
       "image": "raw_data/bags/1ddaa17a-8fc9-4786-a1ca-816a735e85d4.jpeg",
       "rawPath": "raw_data/bags/1ddaa17a-8fc9-4786-a1ca-816a735e85d4.jpeg"
     },
     {
       "id": "bags/1f88fed1-d0cd-4a6a-ad66-da85974c5b26.jpeg",
-      "sku": "CE-BG-008",
+      "sku": "CE-BG-007",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-008",
+      "title": "Ladies Bags - Design CE-BG-007",
       "isAutoTitle": true,
       "image": "raw_data/bags/1f88fed1-d0cd-4a6a-ad66-da85974c5b26.jpeg",
       "rawPath": "raw_data/bags/1f88fed1-d0cd-4a6a-ad66-da85974c5b26.jpeg"
     },
     {
       "id": "bags/3c374fef-8302-4b1d-bdd6-b9be79f7dad5.jpeg",
-      "sku": "CE-BG-009",
+      "sku": "CE-BG-008",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-009",
+      "title": "Ladies Bags - Design CE-BG-008",
       "isAutoTitle": true,
       "image": "raw_data/bags/3c374fef-8302-4b1d-bdd6-b9be79f7dad5.jpeg",
       "rawPath": "raw_data/bags/3c374fef-8302-4b1d-bdd6-b9be79f7dad5.jpeg"
     },
     {
       "id": "bags/432b5b17-965a-4400-a2c7-bfeecd8fc36b.jpeg",
-      "sku": "CE-BG-010",
+      "sku": "CE-BG-009",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-010",
+      "title": "Ladies Bags - Design CE-BG-009",
       "isAutoTitle": true,
       "image": "raw_data/bags/432b5b17-965a-4400-a2c7-bfeecd8fc36b.jpeg",
       "rawPath": "raw_data/bags/432b5b17-965a-4400-a2c7-bfeecd8fc36b.jpeg"
     },
     {
       "id": "bags/4596c316-5400-4061-b6de-8020de210f27.jpeg",
-      "sku": "CE-BG-011",
+      "sku": "CE-BG-010",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-011",
+      "title": "Ladies Bags - Design CE-BG-010",
       "isAutoTitle": true,
       "image": "raw_data/bags/4596c316-5400-4061-b6de-8020de210f27.jpeg",
       "rawPath": "raw_data/bags/4596c316-5400-4061-b6de-8020de210f27.jpeg"
     },
     {
       "id": "bags/5e4285f9-0c51-45a8-937f-cd13595b93f5.jpeg",
-      "sku": "CE-BG-012",
+      "sku": "CE-BG-011",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-012",
+      "title": "Ladies Bags - Design CE-BG-011",
       "isAutoTitle": true,
       "image": "raw_data/bags/5e4285f9-0c51-45a8-937f-cd13595b93f5.jpeg",
       "rawPath": "raw_data/bags/5e4285f9-0c51-45a8-937f-cd13595b93f5.jpeg"
     },
     {
       "id": "bags/682bb854-13d9-4f84-9c63-3a102195d92f.jpeg",
-      "sku": "CE-BG-013",
+      "sku": "CE-BG-012",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-013",
+      "title": "Ladies Bags - Design CE-BG-012",
       "isAutoTitle": true,
       "image": "raw_data/bags/682bb854-13d9-4f84-9c63-3a102195d92f.jpeg",
       "rawPath": "raw_data/bags/682bb854-13d9-4f84-9c63-3a102195d92f.jpeg"
     },
     {
       "id": "bags/6e798c2f-2f44-4647-bc62-0534f199ef86.jpeg",
-      "sku": "CE-BG-014",
+      "sku": "CE-BG-013",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-014",
+      "title": "Ladies Bags - Design CE-BG-013",
       "isAutoTitle": true,
       "image": "raw_data/bags/6e798c2f-2f44-4647-bc62-0534f199ef86.jpeg",
       "rawPath": "raw_data/bags/6e798c2f-2f44-4647-bc62-0534f199ef86.jpeg"
     },
     {
       "id": "bags/707aa6d8-fe22-48ce-9fa1-22d3bcebcb42.jpeg",
-      "sku": "CE-BG-015",
+      "sku": "CE-BG-014",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-015",
+      "title": "Ladies Bags - Design CE-BG-014",
       "isAutoTitle": true,
       "image": "raw_data/bags/707aa6d8-fe22-48ce-9fa1-22d3bcebcb42.jpeg",
       "rawPath": "raw_data/bags/707aa6d8-fe22-48ce-9fa1-22d3bcebcb42.jpeg"
     },
     {
       "id": "bags/7d31c58b-6a4f-464e-a602-94bf31aa20ec.jpeg",
-      "sku": "CE-BG-016",
+      "sku": "CE-BG-015",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-016",
+      "title": "Ladies Bags - Design CE-BG-015",
       "isAutoTitle": true,
       "image": "raw_data/bags/7d31c58b-6a4f-464e-a602-94bf31aa20ec.jpeg",
       "rawPath": "raw_data/bags/7d31c58b-6a4f-464e-a602-94bf31aa20ec.jpeg"
     },
     {
       "id": "bags/81aZdMNttdL._AC_UY1000_FMwebp_.webp",
-      "sku": "CE-BG-017",
+      "sku": "CE-BG-016",
       "category": "bags",
       "categoryCode": "BG",
       "title": "81aZdMNttdL. AC UY1000 FMwebp",
@@ -287,57 +277,57 @@
     },
     {
       "id": "bags/8de61478-c6d5-4424-8903-baf343ea1efc.jpeg",
-      "sku": "CE-BG-018",
+      "sku": "CE-BG-017",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-018",
+      "title": "Ladies Bags - Design CE-BG-017",
       "isAutoTitle": true,
       "image": "raw_data/bags/8de61478-c6d5-4424-8903-baf343ea1efc.jpeg",
       "rawPath": "raw_data/bags/8de61478-c6d5-4424-8903-baf343ea1efc.jpeg"
     },
     {
       "id": "bags/a8e05b4a-0d55-4cef-922d-a88339b1c54f.jpeg",
-      "sku": "CE-BG-019",
+      "sku": "CE-BG-018",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-019",
+      "title": "Ladies Bags - Design CE-BG-018",
       "isAutoTitle": true,
       "image": "raw_data/bags/a8e05b4a-0d55-4cef-922d-a88339b1c54f.jpeg",
       "rawPath": "raw_data/bags/a8e05b4a-0d55-4cef-922d-a88339b1c54f.jpeg"
     },
     {
       "id": "bags/ad817873-c763-4bf7-8175-e5e5a8831f72.jpeg",
-      "sku": "CE-BG-020",
+      "sku": "CE-BG-019",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-020",
+      "title": "Ladies Bags - Design CE-BG-019",
       "isAutoTitle": true,
       "image": "raw_data/bags/ad817873-c763-4bf7-8175-e5e5a8831f72.jpeg",
       "rawPath": "raw_data/bags/ad817873-c763-4bf7-8175-e5e5a8831f72.jpeg"
     },
     {
       "id": "bags/b7a7bde9-d906-402d-a76d-1f920308343a.jpeg",
-      "sku": "CE-BG-021",
+      "sku": "CE-BG-020",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-021",
+      "title": "Ladies Bags - Design CE-BG-020",
       "isAutoTitle": true,
       "image": "raw_data/bags/b7a7bde9-d906-402d-a76d-1f920308343a.jpeg",
       "rawPath": "raw_data/bags/b7a7bde9-d906-402d-a76d-1f920308343a.jpeg"
     },
     {
       "id": "bags/be8749ef-cfec-4e6b-8534-2943e0646595.jpeg",
-      "sku": "CE-BG-022",
+      "sku": "CE-BG-021",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-022",
+      "title": "Ladies Bags - Design CE-BG-021",
       "isAutoTitle": true,
       "image": "raw_data/bags/be8749ef-cfec-4e6b-8534-2943e0646595.jpeg",
       "rawPath": "raw_data/bags/be8749ef-cfec-4e6b-8534-2943e0646595.jpeg"
     },
     {
       "id": "bags/Beautiful Bags.jpeg",
-      "sku": "CE-BG-023",
+      "sku": "CE-BG-022",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Beautiful Bags",
@@ -347,7 +337,7 @@
     },
     {
       "id": "bags/Blush Pink Crystal Embellished Handbag ✨💗.jpeg",
-      "sku": "CE-BG-024",
+      "sku": "CE-BG-023",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Blush Pink Crystal Embellished Handbag",
@@ -357,7 +347,7 @@
     },
     {
       "id": "bags/Bridal bag.jpeg",
-      "sku": "CE-BG-025",
+      "sku": "CE-BG-024",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Bridal bag",
@@ -367,7 +357,7 @@
     },
     {
       "id": "bags/bridal-clutch-for-women-party-wear-ladies-hand-bag-txtgld-clutch-resized-original-imahmxhczwzacfsb.jpeg",
-      "sku": "CE-BG-026",
+      "sku": "CE-BG-025",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Bridal Clutch For Women Party Wear Ladies Hand Bag Txtgld Clutch",
@@ -377,17 +367,17 @@
     },
     {
       "id": "bags/cf94dfc7-0e6d-4934-9c87-74fb42868be1.jpeg",
-      "sku": "CE-BG-027",
+      "sku": "CE-BG-026",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-027",
+      "title": "Ladies Bags - Design CE-BG-026",
       "isAutoTitle": true,
       "image": "raw_data/bags/cf94dfc7-0e6d-4934-9c87-74fb42868be1.jpeg",
       "rawPath": "raw_data/bags/cf94dfc7-0e6d-4934-9c87-74fb42868be1.jpeg"
     },
     {
       "id": "bags/clutch-purse-for-women-beige-clutch-purse-for-women-formal-resized-original-imahk88zmj4gqzwh.jpeg",
-      "sku": "CE-BG-028",
+      "sku": "CE-BG-027",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Clutch Purse For Women Beige Clutch Purse For Women Formal",
@@ -397,7 +387,7 @@
     },
     {
       "id": "bags/clutch-purse-for-women-formal-beige-clutch-purse-for-women-original-imahhpd9ee8hazx8.jpeg",
-      "sku": "CE-BG-029",
+      "sku": "CE-BG-028",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Clutch Purse For Women Formal Beige Clutch Purse For Women",
@@ -407,7 +397,7 @@
     },
     {
       "id": "bags/cosmetic-box-portable-makeup-travel-hard-shell-travel-luggage-original-imahjh7jaq3br7qg.jpeg",
-      "sku": "CE-BG-030",
+      "sku": "CE-BG-029",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Cosmetic Box Portable Makeup Travel Hard Shell Travel Luggage",
@@ -417,7 +407,7 @@
     },
     {
       "id": "bags/cosmetic-bridal-box-trousseau-box-vanity-case-organizer-wedding-original-imahmmvq3cknfzpv.jpeg",
-      "sku": "CE-BG-031",
+      "sku": "CE-BG-030",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Cosmetic Bridal Box Trousseau Box Vanity Case Organizer Wedding",
@@ -427,7 +417,7 @@
     },
     {
       "id": "bags/crown-f-0476-pride-star-original-imaew358zfuweghh.jpeg",
-      "sku": "CE-BG-032",
+      "sku": "CE-BG-031",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Crown F 0476 Pride Star",
@@ -437,27 +427,27 @@
     },
     {
       "id": "bags/e2d2365d-3694-4f22-98d1-49373f712038.jpeg",
-      "sku": "CE-BG-033",
+      "sku": "CE-BG-032",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-033",
+      "title": "Ladies Bags - Design CE-BG-032",
       "isAutoTitle": true,
       "image": "raw_data/bags/e2d2365d-3694-4f22-98d1-49373f712038.jpeg",
       "rawPath": "raw_data/bags/e2d2365d-3694-4f22-98d1-49373f712038.jpeg"
     },
     {
       "id": "bags/e8e0159b-f036-492c-9510-c3a24fcb9203.jpeg",
-      "sku": "CE-BG-034",
+      "sku": "CE-BG-033",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-034",
+      "title": "Ladies Bags - Design CE-BG-033",
       "isAutoTitle": true,
       "image": "raw_data/bags/e8e0159b-f036-492c-9510-c3a24fcb9203.jpeg",
       "rawPath": "raw_data/bags/e8e0159b-f036-492c-9510-c3a24fcb9203.jpeg"
     },
     {
       "id": "bags/Elegant Crochet Leaf Handbag Pattern _ Autumn Leaf Tote Bag _ Unique Handmade Crochet Purse.jpeg",
-      "sku": "CE-BG-035",
+      "sku": "CE-BG-034",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Elegant Crochet Leaf Handbag Pattern Autumn Leaf Tote Bag",
@@ -467,7 +457,7 @@
     },
     {
       "id": "bags/Elegant Golden Embroidered Clutch 🤍.jpeg",
-      "sku": "CE-BG-036",
+      "sku": "CE-BG-035",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Elegant Golden Embroidered Clutch",
@@ -477,7 +467,7 @@
     },
     {
       "id": "bags/Elegant Hand-Beaded Bridal Potli Bag & Clutch ✨.jpeg",
-      "sku": "CE-BG-037",
+      "sku": "CE-BG-036",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Elegant Hand Beaded Bridal Potli Bag & Clutch",
@@ -487,7 +477,7 @@
     },
     {
       "id": "bags/Fashion Pearl Handle Evening Bag For Women American Retro Elegant Luxurious Design Female Rhinestone.jpeg",
-      "sku": "CE-BG-038",
+      "sku": "CE-BG-037",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Fashion Pearl Handle Evening Bag For Women American Retro",
@@ -497,37 +487,37 @@
     },
     {
       "id": "bags/fdb0ec70-79e6-403b-b507-7205a2655c73.jpeg",
-      "sku": "CE-BG-039",
+      "sku": "CE-BG-038",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-039",
+      "title": "Ladies Bags - Design CE-BG-038",
       "isAutoTitle": true,
       "image": "raw_data/bags/fdb0ec70-79e6-403b-b507-7205a2655c73.jpeg",
       "rawPath": "raw_data/bags/fdb0ec70-79e6-403b-b507-7205a2655c73.jpeg"
     },
     {
       "id": "bags/fe0355a5-b69f-4b80-b97b-e7bb8bcc89db.jpeg",
-      "sku": "CE-BG-040",
+      "sku": "CE-BG-039",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-040",
+      "title": "Ladies Bags - Design CE-BG-039",
       "isAutoTitle": true,
       "image": "raw_data/bags/fe0355a5-b69f-4b80-b97b-e7bb8bcc89db.jpeg",
       "rawPath": "raw_data/bags/fe0355a5-b69f-4b80-b97b-e7bb8bcc89db.jpeg"
     },
     {
       "id": "bags/fee7b0b7-a8cb-44e9-b427-3a41f0ff6274.jpeg",
-      "sku": "CE-BG-041",
+      "sku": "CE-BG-040",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-041",
+      "title": "Ladies Bags - Design CE-BG-040",
       "isAutoTitle": true,
       "image": "raw_data/bags/fee7b0b7-a8cb-44e9-b427-3a41f0ff6274.jpeg",
       "rawPath": "raw_data/bags/fee7b0b7-a8cb-44e9-b427-3a41f0ff6274.jpeg"
     },
     {
       "id": "bags/glam-matte-nude-18-shades-skinplus-original-imahng245yrauafy.jpeg",
-      "sku": "CE-BG-042",
+      "sku": "CE-BG-041",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Glam Matte Nude 18 Shades Skinplus",
@@ -537,7 +527,7 @@
     },
     {
       "id": "bags/glamvault-pink-diamond-makeup-box-classy-travel-organizer-bridal-original-imahe4jgqmwzaqmg.jpeg",
-      "sku": "CE-BG-043",
+      "sku": "CE-BG-042",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Glamvault Pink Diamond Makeup Box Classy Travel Organizer Bridal",
@@ -547,7 +537,7 @@
     },
     {
       "id": "bags/glamvault-pink-diamond-makeup-box-classy-travel-organizer-bridal-original-imahe4jgwgyz3zqf.jpeg",
-      "sku": "CE-BG-044",
+      "sku": "CE-BG-043",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Glamvault Pink Diamond Makeup Box Classy Travel Organizer Bridal",
@@ -557,7 +547,7 @@
     },
     {
       "id": "bags/glory-abs-collection-mini-suit-case-makeup-organizer-bv-phc-resized-original-imahjy7cfhwqgmtn.jpeg",
-      "sku": "CE-BG-045",
+      "sku": "CE-BG-044",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Glory Abs Collection Mini Suit Case Makeup Organizer Bv Phc",
@@ -567,7 +557,7 @@
     },
     {
       "id": "bags/Golden Pearl Party Wear Clutch Bag - Bridal Wedding Potli _ Elora Bags.jpeg",
-      "sku": "CE-BG-046",
+      "sku": "CE-BG-045",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Golden Pearl Party Wear Clutch Bag Bridal Wedding Potli Elora",
@@ -577,7 +567,7 @@
     },
     {
       "id": "bags/Gradient Gold Glitter Rhinestone Evening Handbag With Pearl Flower Decor Metal Top Handle, Luxury.jpeg",
-      "sku": "CE-BG-047",
+      "sku": "CE-BG-046",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Gradient Gold Glitter Rhinestone Evening Handbag With Pearl",
@@ -587,7 +577,7 @@
     },
     {
       "id": "bags/hand-bag-for-woman-girls-hb-703-handbag-exotic-original-imahb6ygrhhsqhzp.jpeg",
-      "sku": "CE-BG-048",
+      "sku": "CE-BG-047",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Hand Bag For Woman Girls Hb 703 Handbag Exotic",
@@ -597,7 +587,7 @@
     },
     {
       "id": "bags/handbag-10-0-26sc1black-handbag-santorini-19-0-original-imahmmw4zhgc47jv.jpeg",
-      "sku": "CE-BG-049",
+      "sku": "CE-BG-048",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Handbag 10 0 26sc1black Handbag Santorini 19 0",
@@ -607,7 +597,7 @@
     },
     {
       "id": "bags/Luxury Diamond Clasp Evening Bag Bowknot Clutch Purse Rhinestone Totes Bags High Quality Handbag.jpeg",
-      "sku": "CE-BG-050",
+      "sku": "CE-BG-049",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Luxury Diamond Clasp Evening Bag Bowknot Clutch Purse",
@@ -617,7 +607,7 @@
     },
     {
       "id": "bags/Luxury handbag 👜.webp",
-      "sku": "CE-BG-051",
+      "sku": "CE-BG-050",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Luxury handbag",
@@ -627,7 +617,7 @@
     },
     {
       "id": "bags/Luxury Maroon Red Crystal Embellished Festive Wedding Clutch Bag.jpeg",
-      "sku": "CE-BG-052",
+      "sku": "CE-BG-051",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Luxury Maroon Red Crystal Embellished Festive Wedding Clutch Bag",
@@ -637,7 +627,7 @@
     },
     {
       "id": "bags/Luxury Pearl and Crystal Beaded Evening Handbag.jpeg",
-      "sku": "CE-BG-053",
+      "sku": "CE-BG-052",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Luxury Pearl and Crystal Beaded Evening Handbag",
@@ -647,7 +637,7 @@
     },
     {
       "id": "bags/Luxury Women Golden Rhinestone Evening Bag, Crystal Sparkle Hard Clutch, Removable Chain Handbag for.jpeg",
-      "sku": "CE-BG-054",
+      "sku": "CE-BG-053",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Luxury Women Golden Rhinestone Evening Bag, Crystal Sparkle",
@@ -657,7 +647,7 @@
     },
     {
       "id": "bags/minimal golden white crystal bag with maroon accent.webp",
-      "sku": "CE-BG-055",
+      "sku": "CE-BG-054",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Minimal Golden White Crystal Bag With Maroon Accent",
@@ -667,7 +657,7 @@
     },
     {
       "id": "bags/myler-golden-zz5-rrnexa-original-imahrwffnsqsgczh.jpeg",
-      "sku": "CE-BG-056",
+      "sku": "CE-BG-055",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Myler Golden Zz5 Rrnexa",
@@ -677,7 +667,7 @@
     },
     {
       "id": "bags/Navy Gold Wedding Glam_ Sparkle & Style.jpeg",
-      "sku": "CE-BG-057",
+      "sku": "CE-BG-056",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Navy Gold Wedding Glam Sparkle & Style",
@@ -687,7 +677,7 @@
     },
     {
       "id": "bags/Navy Leaf Crochet Bag Pattern _ Summer Tote.jpeg",
-      "sku": "CE-BG-058",
+      "sku": "CE-BG-057",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Navy Leaf Crochet Bag Pattern Summer Tote",
@@ -697,7 +687,7 @@
     },
     {
       "id": "bags/party silver clutch Luxury Pearl & Crystal Embellished Clutch Bag.jpeg",
-      "sku": "CE-BG-059",
+      "sku": "CE-BG-058",
       "category": "bags",
       "categoryCode": "BG",
       "title": "party silver clutch Luxury Pearl & Crystal Embellished Clutch",
@@ -707,7 +697,7 @@
     },
     {
       "id": "bags/party-clucth-party-clucth-clutch-bag-fantastiqo-original-imahkz2g8zg8yvk3.jpeg",
-      "sku": "CE-BG-060",
+      "sku": "CE-BG-059",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Party Clucth Party Clucth Clutch Bag Fantastiqo",
@@ -717,7 +707,7 @@
     },
     {
       "id": "bags/party-wear-clutch-for-girls-women-small-size-1-8-nsr-dmd12-sling-original-imahzk75kg8bhurf.jpeg",
-      "sku": "CE-BG-061",
+      "sku": "CE-BG-060",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Party Wear Clutch For Girls Women Small Size 1 8 Nsr Dmd12 Sling",
@@ -727,7 +717,7 @@
     },
     {
       "id": "bags/Premium quality Purse for Womens (1).jpeg",
-      "sku": "CE-BG-062",
+      "sku": "CE-BG-061",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Premium quality Purse for Womens",
@@ -737,7 +727,7 @@
     },
     {
       "id": "bags/premium-hard-shell-vanity-case-for-women-762beige-shamax-original-imahqnebs6fy2gn4.jpeg",
-      "sku": "CE-BG-063",
+      "sku": "CE-BG-062",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Premium Hard Shell Vanity Case For Women 762beige Shamax",
@@ -747,7 +737,7 @@
     },
     {
       "id": "bags/rg-metal-necklace-cat-rg-metal-necklace-cat-clutch-sling-bag-original-imahgag2vs849yeq.jpeg",
-      "sku": "CE-BG-064",
+      "sku": "CE-BG-063",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Rg Metal Necklace Cat Rg Metal Necklace Cat Clutch Sling Bag",
@@ -757,7 +747,7 @@
     },
     {
       "id": "bags/Rhinestone Formal Evening Clutch Bag Sparkly Diamond Handbag for Cocktail Prom Party Wedding.jpeg",
-      "sku": "CE-BG-065",
+      "sku": "CE-BG-064",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Rhinestone Formal Evening Clutch Bag Sparkly Diamond Handbag",
@@ -767,7 +757,7 @@
     },
     {
       "id": "bags/Shop Pink Crystals Nysa Glass Beads Encrusted Flap Designer Clutch for Women on Aza Fashions_.jpeg",
-      "sku": "CE-BG-066",
+      "sku": "CE-BG-065",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Shop Pink Crystals Nysa Glass Beads Encrusted Flap Designer",
@@ -777,7 +767,7 @@
     },
     {
       "id": "bags/structured-design-handbag-12-7-wm-78-hand-held-bag-women-marks-resized-original-imahhv77zuyxfh8g.jpeg",
-      "sku": "CE-BG-067",
+      "sku": "CE-BG-066",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Structured Design Handbag 12 7 Wm 78 Hand Held Bag Women Marks",
@@ -787,7 +777,7 @@
     },
     {
       "id": "bags/WHITE_SANDS_N9_MINI_MAUVE_1192000x2800px.jpg",
-      "sku": "CE-BG-068",
+      "sku": "CE-BG-067",
       "category": "bags",
       "categoryCode": "BG",
       "title": "White Sands N9 Mini Mauve",
@@ -797,7 +787,7 @@
     },
     {
       "id": "bags/Women Rhinestone Evening Clutch for Women Crystal Sparkly Wedding Party Prom Handbag Purse with.jpeg",
-      "sku": "CE-BG-069",
+      "sku": "CE-BG-068",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Women Rhinestone Evening Clutch for Women Crystal Sparkly",
@@ -807,7 +797,7 @@
     },
     {
       "id": "bags/women-bridal-party-cluth-bag-silv-women-cluth-bag-ascoon-original-imahzgjayygf7y68.jpeg",
-      "sku": "CE-BG-070",
+      "sku": "CE-BG-069",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Women Bridal Party Cluth Bag Silv Women Cluth Bag Ascoon",
@@ -817,7 +807,7 @@
     },
     {
       "id": "bags/women-s-handbag-with-zipper-closure-stylish-crossbody-bag-with-original-imahdnx5wezz69pb.jpeg",
-      "sku": "CE-BG-071",
+      "sku": "CE-BG-070",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Women S Handbag With Zipper Closure Stylish Crossbody Bag With",
@@ -827,7 +817,7 @@
     },
     {
       "id": "bags/women-s-handbag-with-zipper-closure-stylish-crossbody-bag-with-resized-original-imahdnx5u5wqhxv4.jpeg",
-      "sku": "CE-BG-072",
+      "sku": "CE-BG-071",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Women S Handbag With Zipper Closure Stylish Crossbody Bag With",
@@ -837,7 +827,7 @@
     },
     {
       "id": "bags/XIYUAN Romantic Large Flower Sparkly Rhinestone Clutch Women Pink Lace Hollow Evening Bag Birthday.jpeg",
-      "sku": "CE-BG-073",
+      "sku": "CE-BG-072",
       "category": "bags",
       "categoryCode": "BG",
       "title": "XIYUAN Romantic Large Flower Sparkly Rhinestone Clutch Women",
@@ -847,17 +837,17 @@
     },
     {
       "id": "bags/z8pws_512.avif",
-      "sku": "CE-BG-074",
+      "sku": "CE-BG-073",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-074",
+      "title": "Ladies Bags - Design CE-BG-073",
       "isAutoTitle": true,
       "image": "raw_data/bags/z8pws_512.avif",
       "rawPath": "raw_data/bags/z8pws_512.avif"
     },
     {
       "id": "bags/zpm-1-white-10-white-satchel-santorini-19-resized-original-imahgg5c2xnmbcmb.jpeg",
-      "sku": "CE-BG-075",
+      "sku": "CE-BG-074",
       "category": "bags",
       "categoryCode": "BG",
       "title": "Zpm 1 White 10 White Satchel Santorini 19",
@@ -867,20 +857,20 @@
     },
     {
       "id": "bags/Сумка (1).jpeg",
-      "sku": "CE-BG-076",
+      "sku": "CE-BG-075",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-076",
+      "title": "Ladies Bags - Design CE-BG-075",
       "isAutoTitle": true,
       "image": "raw_data/bags/%D0%A1%D1%83%D0%BC%D0%BA%D0%B0%20%281%29.jpeg",
       "rawPath": "raw_data/bags/Сумка (1).jpeg"
     },
     {
       "id": "bags/Сумка.jpeg",
-      "sku": "CE-BG-077",
+      "sku": "CE-BG-076",
       "category": "bags",
       "categoryCode": "BG",
-      "title": "Ladies Bags - Design CE-BG-077",
+      "title": "Ladies Bags - Design CE-BG-076",
       "isAutoTitle": true,
       "image": "raw_data/bags/%D0%A1%D1%83%D0%BC%D0%BA%D0%B0.jpeg",
       "rawPath": "raw_data/bags/Сумка.jpeg"
