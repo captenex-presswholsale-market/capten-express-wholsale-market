@@ -1,7 +1,7 @@
 {
   "brand": "Capten Express Wholesale Market",
-  "generatedAt": "2026-11-30T07:35:31Z",
-  "totalProducts": 180,
+  "generatedAt": "2026-11-30T07:37:52Z",
+  "totalProducts": 203,
   "categories": [
     {
       "id": "bags",
@@ -35,6 +35,17 @@
         "bn": "কানের দুল ও ঝুমকা"
       },
       "count": 67
+    },
+    {
+      "id": "lipstik",
+      "code": "LP",
+      "order": 10,
+      "names": {
+        "en": "Lipsticks & Lip Care",
+        "hi": "लिपस्टिक और लिप केयर",
+        "bn": "লিপস্টিক ও লিপ কেয়ার"
+      },
+      "count": 23
     }
   ],
   "items": [
@@ -1837,6 +1848,236 @@
       "isAutoTitle": false,
       "image": "raw_data/gale-ka-set/%E2%9C%A8%20Royal%20Ruby%20%26%20Emerald%20Pearl%20Bridal%20Jewellery%20Set%20_%20Luxury%20Traditional%20Necklace%20Collection%20%E2%9D%A4%EF%B8%8F%F0%9F%92%9A.jpeg",
       "rawPath": "raw_data/gale-ka-set/✨ Royal Ruby & Emerald Pearl Bridal Jewellery Set _ Luxury Traditional Necklace Collection ❤️💚.jpeg"
+    },
+    {
+      "id": "lipstik/download (12).jpg",
+      "sku": "CE-LP-001",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-001",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2812%29.jpg",
+      "rawPath": "raw_data/lipstik/download (12).jpg"
+    },
+    {
+      "id": "lipstik/download (13).jpg",
+      "sku": "CE-LP-002",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-002",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2813%29.jpg",
+      "rawPath": "raw_data/lipstik/download (13).jpg"
+    },
+    {
+      "id": "lipstik/download (14).jpg",
+      "sku": "CE-LP-003",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-003",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2814%29.jpg",
+      "rawPath": "raw_data/lipstik/download (14).jpg"
+    },
+    {
+      "id": "lipstik/download (15).webp",
+      "sku": "CE-LP-004",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-004",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2815%29.webp",
+      "rawPath": "raw_data/lipstik/download (15).webp"
+    },
+    {
+      "id": "lipstik/download (16).jpg",
+      "sku": "CE-LP-005",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-005",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2816%29.jpg",
+      "rawPath": "raw_data/lipstik/download (16).jpg"
+    },
+    {
+      "id": "lipstik/download (17).jpg",
+      "sku": "CE-LP-006",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-006",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2817%29.jpg",
+      "rawPath": "raw_data/lipstik/download (17).jpg"
+    },
+    {
+      "id": "lipstik/download (18).jpg",
+      "sku": "CE-LP-007",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-007",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2818%29.jpg",
+      "rawPath": "raw_data/lipstik/download (18).jpg"
+    },
+    {
+      "id": "lipstik/download (19).jpg",
+      "sku": "CE-LP-008",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-008",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2819%29.jpg",
+      "rawPath": "raw_data/lipstik/download (19).jpg"
+    },
+    {
+      "id": "lipstik/download (20).jpg",
+      "sku": "CE-LP-009",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-009",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2820%29.jpg",
+      "rawPath": "raw_data/lipstik/download (20).jpg"
+    },
+    {
+      "id": "lipstik/download (21).jpg",
+      "sku": "CE-LP-010",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-010",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2821%29.jpg",
+      "rawPath": "raw_data/lipstik/download (21).jpg"
+    },
+    {
+      "id": "lipstik/download (22).jpg",
+      "sku": "CE-LP-011",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-011",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2822%29.jpg",
+      "rawPath": "raw_data/lipstik/download (22).jpg"
+    },
+    {
+      "id": "lipstik/download (23).jpg",
+      "sku": "CE-LP-012",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-012",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2823%29.jpg",
+      "rawPath": "raw_data/lipstik/download (23).jpg"
+    },
+    {
+      "id": "lipstik/download (24).jpg",
+      "sku": "CE-LP-013",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-013",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2824%29.jpg",
+      "rawPath": "raw_data/lipstik/download (24).jpg"
+    },
+    {
+      "id": "lipstik/download (25).jpg",
+      "sku": "CE-LP-014",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-014",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2825%29.jpg",
+      "rawPath": "raw_data/lipstik/download (25).jpg"
+    },
+    {
+      "id": "lipstik/download (26).jpg",
+      "sku": "CE-LP-015",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-015",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2826%29.jpg",
+      "rawPath": "raw_data/lipstik/download (26).jpg"
+    },
+    {
+      "id": "lipstik/download (27).jpg",
+      "sku": "CE-LP-016",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-016",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2827%29.jpg",
+      "rawPath": "raw_data/lipstik/download (27).jpg"
+    },
+    {
+      "id": "lipstik/download (28).jpg",
+      "sku": "CE-LP-017",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipsticks - Design CE-LP-017",
+      "isAutoTitle": true,
+      "image": "raw_data/lipstik/download%20%2828%29.jpg",
+      "rawPath": "raw_data/lipstik/download (28).jpg"
+    },
+    {
+      "id": "lipstik/Huda Beauty Liquid Matte Lipstick Shades.webp",
+      "sku": "CE-LP-018",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Huda Beauty Liquid Matte Lipstick Shades",
+      "isAutoTitle": false,
+      "image": "raw_data/lipstik/Huda%20Beauty%20Liquid%20Matte%20Lipstick%20Shades.webp",
+      "rawPath": "raw_data/lipstik/Huda Beauty Liquid Matte Lipstick Shades.webp"
+    },
+    {
+      "id": "lipstik/JAKIORAMOUR.webp",
+      "sku": "CE-LP-019",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Jakioramour",
+      "isAutoTitle": false,
+      "image": "raw_data/lipstik/JAKIORAMOUR.webp",
+      "rawPath": "raw_data/lipstik/JAKIORAMOUR.webp"
+    },
+    {
+      "id": "lipstik/lips.jpg",
+      "sku": "CE-LP-020",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lips",
+      "isAutoTitle": false,
+      "image": "raw_data/lipstik/lips.jpg",
+      "rawPath": "raw_data/lipstik/lips.jpg"
+    },
+    {
+      "id": "lipstik/lipstick 💋.jpg",
+      "sku": "CE-LP-021",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Lipstick",
+      "isAutoTitle": false,
+      "image": "raw_data/lipstik/lipstick%20%F0%9F%92%8B.jpg",
+      "rawPath": "raw_data/lipstik/lipstick 💋.jpg"
+    },
+    {
+      "id": "lipstik/Maybelline Lipstick.webp",
+      "sku": "CE-LP-022",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Maybelline Lipstick",
+      "isAutoTitle": false,
+      "image": "raw_data/lipstik/Maybelline%20Lipstick.webp",
+      "rawPath": "raw_data/lipstik/Maybelline Lipstick.webp"
+    },
+    {
+      "id": "lipstik/Want them All_ ANNY nail polishes.jpg",
+      "sku": "CE-LP-023",
+      "category": "lipstik",
+      "categoryCode": "LP",
+      "title": "Want them All ANNY nail polishes",
+      "isAutoTitle": false,
+      "image": "raw_data/lipstik/Want%20them%20All_%20ANNY%20nail%20polishes.jpg",
+      "rawPath": "raw_data/lipstik/Want them All_ ANNY nail polishes.jpg"
     }
   ]
 }
