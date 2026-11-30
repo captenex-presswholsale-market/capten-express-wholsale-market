@@ -2,91 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://captenexpress.github.io/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <loc>https://captenex-presswholsale-market.github.io/capten-express-wholsale-market/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://captenexpress.github.io/assets/brand/capten-logo.png</image:loc>
+      <image:loc>https://captenex-presswholsale-market.github.io/capten-express-wholsale-market/assets/brand/capten-logo.png</image:loc>
       <image:title>Capten Express Wholesale Market Logo</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=bags</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=dulhan-churi</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=dulhan-makeup-boxes</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=gale-ka-set</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=ear-rings</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=mangtikka</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=payal</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=rings</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=watches</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=lipstick</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=makeup-brush</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=makeup-powder</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://captenexpress.github.io/?category=nail-polish</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
   </url>
 </urlset>
