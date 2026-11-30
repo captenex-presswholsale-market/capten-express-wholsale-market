@@ -1,7 +1,7 @@
 {
   "brand": "Capten Express Wholesale Market",
-  "generatedAt": "2026-11-30T07:37:52Z",
-  "totalProducts": 203,
+  "generatedAt": "2026-11-30T07:40:35Z",
+  "totalProducts": 232,
   "categories": [
     {
       "id": "bags",
@@ -35,6 +35,17 @@
         "bn": "কানের দুল ও ঝুমকা"
       },
       "count": 67
+    },
+    {
+      "id": "mangtikka",
+      "code": "MT",
+      "order": 6,
+      "names": {
+        "en": "Mangtikka & Matha Patti",
+        "hi": "मांगटीका और माथा पट्टी",
+        "bn": "মাংটিকা ও মাথাপট্টি"
+      },
+      "count": 29
     },
     {
       "id": "lipstik",
@@ -2078,6 +2089,296 @@
       "isAutoTitle": false,
       "image": "raw_data/lipstik/Want%20them%20All_%20ANNY%20nail%20polishes.jpg",
       "rawPath": "raw_data/lipstik/Want them All_ ANNY nail polishes.jpg"
+    },
+    {
+      "id": "mangtikka/American Diamond Jewellery_ American Diamond Tika_.jpg",
+      "sku": "CE-MT-001",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "American Diamond Jewellery American Diamond Tika",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/American%20Diamond%20Jewellery_%20American%20Diamond%20Tika_.jpg",
+      "rawPath": "raw_data/mangtikka/American Diamond Jewellery_ American Diamond Tika_.jpg"
+    },
+    {
+      "id": "mangtikka/Bridal & Party Makeup Inspiration for a Gorgeous Look.jpg",
+      "sku": "CE-MT-002",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Bridal & Party Makeup Inspiration for a Gorgeous Look",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/Bridal%20%26%20Party%20Makeup%20Inspiration%20for%20a%20Gorgeous%20Look.jpg",
+      "rawPath": "raw_data/mangtikka/Bridal & Party Makeup Inspiration for a Gorgeous Look.jpg"
+    },
+    {
+      "id": "mangtikka/Bridal Tikka Collection (1).jpg",
+      "sku": "CE-MT-003",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Bridal Tikka Collection",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/Bridal%20Tikka%20Collection%20%281%29.jpg",
+      "rawPath": "raw_data/mangtikka/Bridal Tikka Collection (1).jpg"
+    },
+    {
+      "id": "mangtikka/Bridal Tikka Collection.jpg",
+      "sku": "CE-MT-004",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Bridal Tikka Collection",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/Bridal%20Tikka%20Collection.jpg",
+      "rawPath": "raw_data/mangtikka/Bridal Tikka Collection.jpg"
+    },
+    {
+      "id": "mangtikka/Buy Gold Plated Kundan Teardrop Maangtikka by Paisley Pop Online at Aza Fashions_.jpg",
+      "sku": "CE-MT-005",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Buy Gold Plated Kundan Teardrop Maangtikka by Paisley Pop",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/Buy%20Gold%20Plated%20Kundan%20Teardrop%20Maangtikka%20by%20Paisley%20Pop%20Online%20at%20Aza%20Fashions_.jpg",
+      "rawPath": "raw_data/mangtikka/Buy Gold Plated Kundan Teardrop Maangtikka by Paisley Pop Online at Aza Fashions_.jpg"
+    },
+    {
+      "id": "mangtikka/download (52).jpg",
+      "sku": "CE-MT-006",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-006",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2852%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (52).jpg"
+    },
+    {
+      "id": "mangtikka/download (53).jpg",
+      "sku": "CE-MT-007",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-007",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2853%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (53).jpg"
+    },
+    {
+      "id": "mangtikka/download (54).jpg",
+      "sku": "CE-MT-008",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-008",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2854%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (54).jpg"
+    },
+    {
+      "id": "mangtikka/download (55).jpg",
+      "sku": "CE-MT-009",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-009",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2855%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (55).jpg"
+    },
+    {
+      "id": "mangtikka/download (56).jpg",
+      "sku": "CE-MT-010",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-010",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2856%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (56).jpg"
+    },
+    {
+      "id": "mangtikka/download (57).jpg",
+      "sku": "CE-MT-011",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-011",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2857%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (57).jpg"
+    },
+    {
+      "id": "mangtikka/download (58).jpg",
+      "sku": "CE-MT-012",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-012",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2858%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (58).jpg"
+    },
+    {
+      "id": "mangtikka/download (59).jpg",
+      "sku": "CE-MT-013",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-013",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2859%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (59).jpg"
+    },
+    {
+      "id": "mangtikka/download (60).jpg",
+      "sku": "CE-MT-014",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-014",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2860%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (60).jpg"
+    },
+    {
+      "id": "mangtikka/download (61).jpg",
+      "sku": "CE-MT-015",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-015",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2861%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (61).jpg"
+    },
+    {
+      "id": "mangtikka/download (62).jpg",
+      "sku": "CE-MT-016",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-016",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2862%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (62).jpg"
+    },
+    {
+      "id": "mangtikka/download (63).jpg",
+      "sku": "CE-MT-017",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-017",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2863%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (63).jpg"
+    },
+    {
+      "id": "mangtikka/download (64).jpg",
+      "sku": "CE-MT-018",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-018",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2864%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (64).jpg"
+    },
+    {
+      "id": "mangtikka/download (65).jpg",
+      "sku": "CE-MT-019",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-019",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2865%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (65).jpg"
+    },
+    {
+      "id": "mangtikka/download (66).jpg",
+      "sku": "CE-MT-020",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtikka - Design CE-MT-020",
+      "isAutoTitle": true,
+      "image": "raw_data/mangtikka/download%20%2866%29.jpg",
+      "rawPath": "raw_data/mangtikka/download (66).jpg"
+    },
+    {
+      "id": "mangtikka/Elegant South Indian Bridal Makeup Look with Glowing Skin.jpg",
+      "sku": "CE-MT-021",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Elegant South Indian Bridal Makeup Look with Glowing Skin",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/Elegant%20South%20Indian%20Bridal%20Makeup%20Look%20with%20Glowing%20Skin.jpg",
+      "rawPath": "raw_data/mangtikka/Elegant South Indian Bridal Makeup Look with Glowing Skin.jpg"
+    },
+    {
+      "id": "mangtikka/Gold Tikka Designs_ Gold tikka Jewelry. Gold Tikka.jpg",
+      "sku": "CE-MT-022",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Gold Tikka Designs Gold tikka Jewelry. Gold Tikka",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/Gold%20Tikka%20Designs_%20Gold%20tikka%20Jewelry.%20Gold%20Tikka.jpg",
+      "rawPath": "raw_data/mangtikka/Gold Tikka Designs_ Gold tikka Jewelry. Gold Tikka.jpg"
+    },
+    {
+      "id": "mangtikka/Golden pearl mangtika ✨.jpg",
+      "sku": "CE-MT-023",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Golden pearl mangtika",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/Golden%20pearl%20mangtika%20%E2%9C%A8.jpg",
+      "rawPath": "raw_data/mangtikka/Golden pearl mangtika ✨.jpg"
+    },
+    {
+      "id": "mangtikka/Maang teeka.jpg",
+      "sku": "CE-MT-024",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Maang teeka",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/Maang%20teeka.jpg",
+      "rawPath": "raw_data/mangtikka/Maang teeka.jpg"
+    },
+    {
+      "id": "mangtikka/Mangtika.jpg",
+      "sku": "CE-MT-025",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mangtika",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/Mangtika.jpg",
+      "rawPath": "raw_data/mangtikka/Mangtika.jpg"
+    },
+    {
+      "id": "mangtikka/Maroon Tikka_ Ruby Tikka_.jpg",
+      "sku": "CE-MT-026",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Maroon Tikka Ruby Tikka",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/Maroon%20Tikka_%20Ruby%20Tikka_.jpg",
+      "rawPath": "raw_data/mangtikka/Maroon Tikka_ Ruby Tikka_.jpg"
+    },
+    {
+      "id": "mangtikka/mattha tikka.jpg",
+      "sku": "CE-MT-027",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Mattha Tikka",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/mattha%20tikka.jpg",
+      "rawPath": "raw_data/mangtikka/mattha tikka.jpg"
+    },
+    {
+      "id": "mangtikka/Sindhuja Red Green Antique Maang Tikka.jpg",
+      "sku": "CE-MT-028",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Sindhuja Red Green Antique Maang Tikka",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/Sindhuja%20Red%20Green%20Antique%20Maang%20Tikka.jpg",
+      "rawPath": "raw_data/mangtikka/Sindhuja Red Green Antique Maang Tikka.jpg"
+    },
+    {
+      "id": "mangtikka/ZYANNA MUDHRA GOLD MANG TIKKA.jpg",
+      "sku": "CE-MT-029",
+      "category": "mangtikka",
+      "categoryCode": "MT",
+      "title": "Zyanna Mudhra Gold Mang Tikka",
+      "isAutoTitle": false,
+      "image": "raw_data/mangtikka/ZYANNA%20MUDHRA%20GOLD%20MANG%20TIKKA.jpg",
+      "rawPath": "raw_data/mangtikka/ZYANNA MUDHRA GOLD MANG TIKKA.jpg"
     }
   ]
 }
