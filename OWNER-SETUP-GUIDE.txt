@@ -1,0 +1,52 @@
+====================================================================
+CAPTEN EXPRESS WHOLESALE MARKET — OWNER GUIDE (FOR YOU ONLY)
+====================================================================
+Address : Thakurganj, Urdu Colony Road, Pin Code 855116, Bihar
+Supply  : Kishanganj & Bahadurganj (Bihar)
+Contact : 9693063267 | shaanrahi322@gmail.com
+
+1. HOW TO HOST ON GITHUB PAGES (NO GITHUB LOGO ON WEBSITE)
+   - Create a public repository on GitHub (for example: "captenexpress.github.io"
+     or "capten-express").
+   - Upload ALL files and folders inside this "boss" folder — INCLUDING:
+       .nojekyll
+       .github/workflows/sync-catalog.yml
+       assets/
+       data/
+       raw_data/
+       scripts/
+       index.html
+       robots.txt
+       sitemap.xml
+       site.webmanifest
+   - Important: Make sure hidden dot-folders (.github and .nojekyll) are also
+     uploaded!
+   - Go to Repository Settings -> Pages -> Source: "Deploy from a branch" ->
+     Select "main" and "/ (root)" -> Save.
+   - Go to Repository Settings -> Actions -> General -> Workflow permissions ->
+     Select "Read and write permissions" -> Save.
+
+2. HOW TO ADD OR DELETE STOCK PHOTOS WITHOUT TOUCHING CODE
+   - Open the "raw_data" folder directly on GitHub.com.
+   - Pick any product folder (for example: bags, dulhan-churi, ear-rings,
+     gale-ka-set, watches, lipstick, nail-polish, other-products, etc.).
+   - To REMOVE an item: click the photo -> "..." -> Delete file -> Commit changes.
+   - To ADD new stock: click "Add file" -> "Upload files" -> drop new photos ->
+     Commit changes.
+   - You can also create a brand new folder inside "raw_data/" for a new item
+     category and upload photos into it!
+   - When you commit changes, the website automatically updates in two ways:
+       a) GitHub Actions automatically optimizes large photos, updates
+          data/catalog.json, data/catalog-fallback.js & sitemap.xml.
+       b) Even while Actions runs, the website checks raw_data/ automatically
+          for new or deleted photos!
+
+3. HOW TO CONNECT GOOGLE SEARCH CONSOLE & GOOGLE ANALYTICS
+   Open index.html and replace these two placeholders near the top <head>:
+   - Search Console:
+       Replace YOUR_GOOGLE_SEARCH_CONSOLE_CODE in:
+       <meta name="google-site-verification" content="YOUR_GOOGLE_SEARCH_CONSOLE_CODE" />
+     Then in Google Search Console, submit your sitemap URL:
+       https://YOUR-SITE-URL/sitemap.xml
+   - Google Analytics (GA4):
+       Replace BOTH occurrences of G-XXXXXXXXXX with your GA4 Measurement ID.

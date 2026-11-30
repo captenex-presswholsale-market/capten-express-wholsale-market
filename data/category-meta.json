@@ -1,0 +1,163 @@
+{
+  "bags": {
+    "code": "BG",
+    "order": 1,
+    "en": "Ladies Bags & Clutches",
+    "hi": "लेडीज बैग और क्लच",
+    "bn": "লেডিস ব্যাগ ও ক্লাচ"
+  },
+  "dulhan-churi": {
+    "code": "DC",
+    "order": 2,
+    "en": "Dulhan Churi & Bangles",
+    "hi": "दुल्हन चूड़ी और कंगन",
+    "bn": "দুলহন চুড়ি ও বালা"
+  },
+  "dulhan churi": {
+    "code": "DC",
+    "order": 2,
+    "en": "Dulhan Churi & Bangles",
+    "hi": "दुल्हन चूड़ी और कंगन",
+    "bn": "দুলহন চুড়ি ও বালা"
+  },
+  "dulhan-makeup-boxes": {
+    "code": "MB",
+    "order": 3,
+    "en": "Dulhan Makeup Boxes",
+    "hi": "दुल्हन मेकअप बॉक्स",
+    "bn": "দুলহন মেকআপ বক্স"
+  },
+  "dulhan-makup-boxes": {
+    "code": "MB",
+    "order": 3,
+    "en": "Dulhan Makeup Boxes",
+    "hi": "दुल्हन मेकअप बॉक्स",
+    "bn": "দুলহন মেকআপ বক্স"
+  },
+  "gale-ka-set": {
+    "code": "GS",
+    "order": 4,
+    "en": "Bridal Gale Ka Set",
+    "hi": "गले का सेट (ब्राइडल हार)",
+    "bn": "গলার সেট (ব্রাইডাল হার)"
+  },
+  "ear-rings": {
+    "code": "ER",
+    "order": 5,
+    "en": "Earrings & Jhumkas",
+    "hi": "इयररिंग्स और झुमका",
+    "bn": "কানের দুল ও ঝুমকা"
+  },
+  "mangtikka": {
+    "code": "MT",
+    "order": 6,
+    "en": "Mangtikka & Matha Patti",
+    "hi": "मांगटीका और माथा पट्टी",
+    "bn": "মাংটিকা ও মাথাপট্টি"
+  },
+  "payal": {
+    "code": "PY",
+    "order": 7,
+    "en": "Payal & Anklets",
+    "hi": "पायल और एंकलेट",
+    "bn": "পায়েল ও নূপুর"
+  },
+  "rings": {
+    "code": "RG",
+    "order": 8,
+    "en": "Rings & Finger Sets",
+    "hi": "अंगूठी (रिंग्स)",
+    "bn": "আংটি (রিং সেট)"
+  },
+  "ring's": {
+    "code": "RG",
+    "order": 8,
+    "en": "Rings & Finger Sets",
+    "hi": "अंगूठी (रिंग्स)",
+    "bn": "আংটি (রিং সেট)"
+  },
+  "watches": {
+    "code": "WT",
+    "order": 9,
+    "en": "Watches & Bracelet Sets",
+    "hi": "घड़ियाँ और ब्रेसलेट सेट",
+    "bn": "ঘড়ি ও ব্রেসলেট সেট"
+  },
+  "watche's": {
+    "code": "WT",
+    "order": 9,
+    "en": "Watches & Bracelet Sets",
+    "hi": "घड़ियाँ और ब्रेसलेट सेट",
+    "bn": "ঘড়ি ও ব্রেসলেট সেট"
+  },
+  "lipstick": {
+    "code": "LP",
+    "order": 10,
+    "en": "Lipsticks & Lip Care",
+    "hi": "लिपस्टिक और लिप केयर",
+    "bn": "লিপস্টিক ও লিপ কেয়ার"
+  },
+  "lipstik": {
+    "code": "LP",
+    "order": 10,
+    "en": "Lipsticks & Lip Care",
+    "hi": "लिपस्टिक और लिप केयर",
+    "bn": "লিপস্টিক ও লিপ কেয়ার"
+  },
+  "makeup-brush": {
+    "code": "BR",
+    "order": 11,
+    "en": "Makeup Brushes & Kits",
+    "hi": "मेकअप ब्रश और किट",
+    "bn": "মেকআপ ব্রাশ ও কিট"
+  },
+  "makup-bursh": {
+    "code": "BR",
+    "order": 11,
+    "en": "Makeup Brushes & Kits",
+    "hi": "मेकअप ब्रश और किट",
+    "bn": "মেকআপ ব্রাশ ও কিট"
+  },
+  "makeup-powder": {
+    "code": "MP",
+    "order": 12,
+    "en": "Compact & Bridal Palettes",
+    "hi": "मेकअप पाउडर और पैलेट",
+    "bn": "মেকআপ পাউডার ও প্যালেট"
+  },
+  "makup-powder": {
+    "code": "MP",
+    "order": 12,
+    "en": "Compact & Bridal Palettes",
+    "hi": "मेकअप पाउडर और पैलेट",
+    "bn": "মেকআপ পাউডার ও প্যালেট"
+  },
+  "nail-polish": {
+    "code": "NP",
+    "order": 13,
+    "en": "Nail Polish & Nail Art",
+    "hi": "नेल पॉलिश",
+    "bn": "নেল পলিশ"
+  },
+  "nail-npolish": {
+    "code": "NP",
+    "order": 13,
+    "en": "Nail Polish & Nail Art",
+    "hi": "नेल पॉलिश",
+    "bn": "নেল পলিশ"
+  },
+  "other-products": {
+    "code": "OT",
+    "order": 99,
+    "en": "Other Wholesale Items",
+    "hi": "अन्य थोक सामान",
+    "bn": "অন্যান্য পাইকারি পণ্য"
+  },
+  "other's-product": {
+    "code": "OT",
+    "order": 99,
+    "en": "Other Wholesale Items",
+    "hi": "अन्य थोक सामान",
+    "bn": "অন্যান্য পাইকারি পণ্য"
+  }
+}

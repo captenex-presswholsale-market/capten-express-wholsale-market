@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="95 10 385 200">
+  <defs>
+    <linearGradient id="capFrontGrad" x1="0%" y1="55%" x2="100%" y2="15%">
+      <stop offset="0%" stop-color="#4A0E78"/>
+      <stop offset="45%" stop-color="#C2185B"/>
+      <stop offset="80%" stop-color="#F57C00"/>
+      <stop offset="100%" stop-color="#FFB300"/>
+    </linearGradient>
+    <linearGradient id="capBackGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E0854"/>
+      <stop offset="100%" stop-color="#6A1B9A"/>
+    </linearGradient>
+    <linearGradient id="visorUnderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21043D"/>
+      <stop offset="70%" stop-color="#4A0E78"/>
+      <stop offset="100%" stop-color="#8E24AA"/>
+    </linearGradient>
+    <linearGradient id="speedGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#2E0854"/>
+      <stop offset="100%" stop-color="#6A1B9A"/>
+    </linearGradient>
+  </defs>
+  <rect x="95" y="10" width="385" height="200" rx="44" fill="#FFFFFF"/>
+  <polygon points="234,74 166,83 232,80" fill="url(#speedGrad)"/>
+  <polygon points="227,92 135,105 225,99" fill="url(#speedGrad)"/>
+  <polygon points="224,111 110,127 223,118" fill="url(#speedGrad)"/>
+  <polygon points="226,130 138,147 227,137" fill="url(#speedGrad)"/>
+  <polygon points="233,148 152,167 238,155" fill="url(#speedGrad)"/>
+  <ellipse cx="292" cy="39" rx="11" ry="5.5" transform="rotate(-8 292 39)" fill="url(#capFrontGrad)"/>
+  <path d="M 292,42 C 243,46 221,92 225,152 C 243,161 263,165 280,163 C 268,115 274,70 292,42 Z" fill="url(#capBackGrad)"/>
+  <path d="M 292,42 C 348,41 391,79 399,132 C 355,128 310,140 280,163 C 268,115 274,70 292,42 Z" fill="url(#capFrontGrad)"/>
+  <path d="M 292,42 C 274,70 268,115 280,163" fill="none" stroke="#E91E63" stroke-width="2.2" opacity="0.7"/>
+  <path d="M 296,44 C 347,44 387,79 395,128" fill="none" stroke="#FFCA28" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+  <path d="M 280,163 C 312,187 358,187 389,160 C 411,142 435,141 457,151 C 433,134 401,129 365,138 C 328,147 300,158 280,163 Z" fill="url(#visorUnderGrad)"/>
+  <path d="M 280,163 C 314,138 359,126 399,132 C 428,136 449,142 463,152 C 445,145 421,144 397,160 C 365,182 318,190 280,163 Z" fill="url(#capFrontGrad)"/>
+  <path d="M 284,163 C 320,188 365,180 397,158 C 421,142 445,143 462,151" fill="none" stroke="#FFB74D" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 317,89 C 323,84 330,78 335,71 L 324,113 C 323,116 325,117 327,115" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 358,74 C 347,77 340,92 342,106 C 344,115 354,116 363,108 C 372,99 375,82 368,74 C 363,69 355,72 354,79" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

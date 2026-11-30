@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Capten Express Wholesale Market — Thakurganj, Urdu Colony Road, Pin 855116
+# Supply Area: Kishanganj & Bahadurganj, Bihar
+Sitemap: sitemap.xml
