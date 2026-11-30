@@ -1,7 +1,7 @@
 {
   "brand": "Capten Express Wholesale Market",
-  "generatedAt": "2026-11-30T07:40:35Z",
-  "totalProducts": 232,
+  "generatedAt": "2026-11-30T07:43:29Z",
+  "totalProducts": 236,
   "categories": [
     {
       "id": "bags",
@@ -57,6 +57,17 @@
         "bn": "লিপস্টিক ও লিপ কেয়ার"
       },
       "count": 23
+    },
+    {
+      "id": "makup-powder",
+      "code": "MP",
+      "order": 12,
+      "names": {
+        "en": "Compact & Bridal Palettes",
+        "hi": "मेकअप पाउडर और पैलेट",
+        "bn": "মেকআপ পাউডার ও প্যালেট"
+      },
+      "count": 4
     }
   ],
   "items": [
@@ -2089,6 +2100,46 @@
       "isAutoTitle": false,
       "image": "raw_data/lipstik/Want%20them%20All_%20ANNY%20nail%20polishes.jpg",
       "rawPath": "raw_data/lipstik/Want them All_ ANNY nail polishes.jpg"
+    },
+    {
+      "id": "makup-powder/luxury-bridal-beauty-gift-makeup-set-coslane-original-imahpjhkbva3ju8q.jpeg",
+      "sku": "CE-MP-001",
+      "category": "makup-powder",
+      "categoryCode": "MP",
+      "title": "Luxury Bridal Beauty Gift Makeup Set Coslane",
+      "isAutoTitle": false,
+      "image": "raw_data/makup-powder/luxury-bridal-beauty-gift-makeup-set-coslane-original-imahpjhkbva3ju8q.jpeg",
+      "rawPath": "raw_data/makup-powder/luxury-bridal-beauty-gift-makeup-set-coslane-original-imahpjhkbva3ju8q.jpeg"
+    },
+    {
+      "id": "makup-powder/makeup-kit-24-eyeshadow-3-blusher-2-compact-powder-4lipcolor-t-y-resized-original-imag5jtgez4qnzmc.jpeg",
+      "sku": "CE-MP-002",
+      "category": "makup-powder",
+      "categoryCode": "MP",
+      "title": "Makeup Kit 24 Eyeshadow 3 Blusher 2 Compact Powder 4lipcolor T",
+      "isAutoTitle": false,
+      "image": "raw_data/makup-powder/makeup-kit-24-eyeshadow-3-blusher-2-compact-powder-4lipcolor-t-y-resized-original-imag5jtgez4qnzmc.jpeg",
+      "rawPath": "raw_data/makup-powder/makeup-kit-24-eyeshadow-3-blusher-2-compact-powder-4lipcolor-t-y-resized-original-imag5jtgez4qnzmc.jpeg"
+    },
+    {
+      "id": "makup-powder/rose-gold-colors-matte-textured-eyeshadow-palette-hinshitshu-original-imagazhgjsh5tvys.jpeg",
+      "sku": "CE-MP-003",
+      "category": "makup-powder",
+      "categoryCode": "MP",
+      "title": "Rose Gold Colors Matte Textured Eyeshadow Palette Hinshitshu",
+      "isAutoTitle": false,
+      "image": "raw_data/makup-powder/rose-gold-colors-matte-textured-eyeshadow-palette-hinshitshu-original-imagazhgjsh5tvys.jpeg",
+      "rawPath": "raw_data/makup-powder/rose-gold-colors-matte-textured-eyeshadow-palette-hinshitshu-original-imagazhgjsh5tvys.jpeg"
+    },
+    {
+      "id": "makup-powder/The-Complete-Bridal-Makeup-Kit_d8779f53.jpeg",
+      "sku": "CE-MP-004",
+      "category": "makup-powder",
+      "categoryCode": "MP",
+      "title": "The Complete Bridal Makeup Kit d8779f53",
+      "isAutoTitle": false,
+      "image": "raw_data/makup-powder/The-Complete-Bridal-Makeup-Kit_d8779f53.jpeg",
+      "rawPath": "raw_data/makup-powder/The-Complete-Bridal-Makeup-Kit_d8779f53.jpeg"
     },
     {
       "id": "mangtikka/American Diamond Jewellery_ American Diamond Tika_.jpg",
