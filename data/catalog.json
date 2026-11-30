@@ -1,7 +1,7 @@
 {
   "brand": "Capten Express Wholesale Market",
-  "generatedAt": "2026-11-30T07:52:10Z",
-  "totalProducts": 273,
+  "generatedAt": "2026-11-30T07:55:19Z",
+  "totalProducts": 293,
   "categories": [
     {
       "id": "bags",
@@ -68,6 +68,17 @@
         "bn": "মাংটিকা ও মাথাপট্টি"
       },
       "count": 29
+    },
+    {
+      "id": "payal",
+      "code": "PY",
+      "order": 7,
+      "names": {
+        "en": "Payal & Anklets",
+        "hi": "पायल और एंकलेट",
+        "bn": "পায়েল ও নূপুর"
+      },
+      "count": 20
     },
     {
       "id": "lipstik",
@@ -2822,6 +2833,206 @@
       "isAutoTitle": false,
       "image": "raw_data/mangtikka/ZYANNA%20MUDHRA%20GOLD%20MANG%20TIKKA.jpg",
       "rawPath": "raw_data/mangtikka/ZYANNA MUDHRA GOLD MANG TIKKA.jpg"
+    },
+    {
+      "id": "payal/Bridal Jewellery Inspired by Heritage & Elegance_.jpg",
+      "sku": "CE-PY-001",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Bridal Jewellery Inspired by Heritage & Elegance",
+      "isAutoTitle": false,
+      "image": "raw_data/payal/Bridal%20Jewellery%20Inspired%20by%20Heritage%20%26%20Elegance_.jpg",
+      "rawPath": "raw_data/payal/Bridal Jewellery Inspired by Heritage & Elegance_.jpg"
+    },
+    {
+      "id": "payal/download (38).jpg",
+      "sku": "CE-PY-002",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal - Design CE-PY-002",
+      "isAutoTitle": true,
+      "image": "raw_data/payal/download%20%2838%29.jpg",
+      "rawPath": "raw_data/payal/download (38).jpg"
+    },
+    {
+      "id": "payal/download (39).jpg",
+      "sku": "CE-PY-003",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal - Design CE-PY-003",
+      "isAutoTitle": true,
+      "image": "raw_data/payal/download%20%2839%29.jpg",
+      "rawPath": "raw_data/payal/download (39).jpg"
+    },
+    {
+      "id": "payal/download (40).jpg",
+      "sku": "CE-PY-004",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal - Design CE-PY-004",
+      "isAutoTitle": true,
+      "image": "raw_data/payal/download%20%2840%29.jpg",
+      "rawPath": "raw_data/payal/download (40).jpg"
+    },
+    {
+      "id": "payal/download (41).jpg",
+      "sku": "CE-PY-005",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal - Design CE-PY-005",
+      "isAutoTitle": true,
+      "image": "raw_data/payal/download%20%2841%29.jpg",
+      "rawPath": "raw_data/payal/download (41).jpg"
+    },
+    {
+      "id": "payal/download (42).jpg",
+      "sku": "CE-PY-006",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal - Design CE-PY-006",
+      "isAutoTitle": true,
+      "image": "raw_data/payal/download%20%2842%29.jpg",
+      "rawPath": "raw_data/payal/download (42).jpg"
+    },
+    {
+      "id": "payal/download (43).jpg",
+      "sku": "CE-PY-007",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal - Design CE-PY-007",
+      "isAutoTitle": true,
+      "image": "raw_data/payal/download%20%2843%29.jpg",
+      "rawPath": "raw_data/payal/download (43).jpg"
+    },
+    {
+      "id": "payal/download (44).jpg",
+      "sku": "CE-PY-008",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal - Design CE-PY-008",
+      "isAutoTitle": true,
+      "image": "raw_data/payal/download%20%2844%29.jpg",
+      "rawPath": "raw_data/payal/download (44).jpg"
+    },
+    {
+      "id": "payal/download (45).jpg",
+      "sku": "CE-PY-009",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal - Design CE-PY-009",
+      "isAutoTitle": true,
+      "image": "raw_data/payal/download%20%2845%29.jpg",
+      "rawPath": "raw_data/payal/download (45).jpg"
+    },
+    {
+      "id": "payal/download (46).jpg",
+      "sku": "CE-PY-010",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal - Design CE-PY-010",
+      "isAutoTitle": true,
+      "image": "raw_data/payal/download%20%2846%29.jpg",
+      "rawPath": "raw_data/payal/download (46).jpg"
+    },
+    {
+      "id": "payal/download (47).jpg",
+      "sku": "CE-PY-011",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal - Design CE-PY-011",
+      "isAutoTitle": true,
+      "image": "raw_data/payal/download%20%2847%29.jpg",
+      "rawPath": "raw_data/payal/download (47).jpg"
+    },
+    {
+      "id": "payal/download (48).jpg",
+      "sku": "CE-PY-012",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal - Design CE-PY-012",
+      "isAutoTitle": true,
+      "image": "raw_data/payal/download%20%2848%29.jpg",
+      "rawPath": "raw_data/payal/download (48).jpg"
+    },
+    {
+      "id": "payal/download (50).jpg",
+      "sku": "CE-PY-013",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal - Design CE-PY-013",
+      "isAutoTitle": true,
+      "image": "raw_data/payal/download%20%2850%29.jpg",
+      "rawPath": "raw_data/payal/download (50).jpg"
+    },
+    {
+      "id": "payal/Handmade Antique Silver Payal with cut stone.jpg",
+      "sku": "CE-PY-014",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Handmade Antique Silver Payal with cut stone",
+      "isAutoTitle": false,
+      "image": "raw_data/payal/Handmade%20Antique%20Silver%20Payal%20with%20cut%20stone.jpg",
+      "rawPath": "raw_data/payal/Handmade Antique Silver Payal with cut stone.jpg"
+    },
+    {
+      "id": "payal/Indian Jewellery Design Ideas For Wedding _ Traditional & Bridal Jewellery Styles.jpg",
+      "sku": "CE-PY-015",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Indian Jewellery Design Ideas For Wedding Traditional & Bridal",
+      "isAutoTitle": false,
+      "image": "raw_data/payal/Indian%20Jewellery%20Design%20Ideas%20For%20Wedding%20_%20Traditional%20%26%20Bridal%20Jewellery%20Styles.jpg",
+      "rawPath": "raw_data/payal/Indian Jewellery Design Ideas For Wedding _ Traditional & Bridal Jewellery Styles.jpg"
+    },
+    {
+      "id": "payal/Painjan_ Steps That Sing Tradition _ Maharashtra Tourism.jpg",
+      "sku": "CE-PY-016",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Painjan Steps That Sing Tradition Maharashtra Tourism",
+      "isAutoTitle": false,
+      "image": "raw_data/payal/Painjan_%20Steps%20That%20Sing%20Tradition%20_%20Maharashtra%20Tourism.jpg",
+      "rawPath": "raw_data/payal/Painjan_ Steps That Sing Tradition _ Maharashtra Tourism.jpg"
+    },
+    {
+      "id": "payal/payal.jpg",
+      "sku": "CE-PY-017",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Payal",
+      "isAutoTitle": false,
+      "image": "raw_data/payal/payal.jpg",
+      "rawPath": "raw_data/payal/payal.jpg"
+    },
+    {
+      "id": "payal/Perfect saree kada.jpg",
+      "sku": "CE-PY-018",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Perfect saree kada",
+      "isAutoTitle": false,
+      "image": "raw_data/payal/Perfect%20saree%20kada.jpg",
+      "rawPath": "raw_data/payal/Perfect saree kada.jpg"
+    },
+    {
+      "id": "payal/Women’s Silver-Tone Payal Anklet Set _ Multi-Layer Chain with Colorful Floral Charms & Hanging Bells.jpg",
+      "sku": "CE-PY-019",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "Women s Silver Tone Payal Anklet Set Multi Layer Chain with",
+      "isAutoTitle": false,
+      "image": "raw_data/payal/Women%E2%80%99s%20Silver-Tone%20Payal%20Anklet%20Set%20_%20Multi-Layer%20Chain%20with%20Colorful%20Floral%20Charms%20%26%20Hanging%20Bells.jpg",
+      "rawPath": "raw_data/payal/Women’s Silver-Tone Payal Anklet Set _ Multi-Layer Chain with Colorful Floral Charms & Hanging Bells.jpg"
+    },
+    {
+      "id": "payal/✨ The perfect anklet for every elegant look! (1).jpg",
+      "sku": "CE-PY-020",
+      "category": "payal",
+      "categoryCode": "PY",
+      "title": "The perfect anklet for every elegant look",
+      "isAutoTitle": false,
+      "image": "raw_data/payal/%E2%9C%A8%20The%20perfect%20anklet%20for%20every%20elegant%20look%21%20%281%29.jpg",
+      "rawPath": "raw_data/payal/✨ The perfect anklet for every elegant look! (1).jpg"
     }
   ]
 }
