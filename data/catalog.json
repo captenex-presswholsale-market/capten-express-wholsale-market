@@ -1,7 +1,7 @@
 {
   "brand": "Capten Express Wholesale Market",
-  "generatedAt": "2026-11-30T07:43:29Z",
-  "totalProducts": 236,
+  "generatedAt": "2026-11-30T07:47:31Z",
+  "totalProducts": 254,
   "categories": [
     {
       "id": "bags",
@@ -13,6 +13,17 @@
         "bn": "লেডিস ব্যাগ ও ক্লাচ"
       },
       "count": 76
+    },
+    {
+      "id": "dulhan-makup-boxes",
+      "code": "MB",
+      "order": 3,
+      "names": {
+        "en": "Dulhan Makeup Boxes",
+        "hi": "दुल्हन मेकअप बॉक्स",
+        "bn": "দুলহন মেকআপ বক্স"
+      },
+      "count": 18
     },
     {
       "id": "gale-ka-set",
@@ -830,6 +841,186 @@
       "isAutoTitle": true,
       "image": "raw_data/bags/%D0%A1%D1%83%D0%BC%D0%BA%D0%B0.jpeg",
       "rawPath": "raw_data/bags/Сумка.jpeg"
+    },
+    {
+      "id": "dulhan-makup-boxes/download (1).jpg",
+      "sku": "CE-MB-001",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Dulhan Makeup Boxes - Design CE-MB-001",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-makup-boxes/download%20%281%29.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/download (1).jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/download (2).jpg",
+      "sku": "CE-MB-002",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Dulhan Makeup Boxes - Design CE-MB-002",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-makup-boxes/download%20%282%29.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/download (2).jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/download (3).webp",
+      "sku": "CE-MB-003",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Dulhan Makeup Boxes - Design CE-MB-003",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-makup-boxes/download%20%283%29.webp",
+      "rawPath": "raw_data/dulhan-makup-boxes/download (3).webp"
+    },
+    {
+      "id": "dulhan-makup-boxes/download (4).jpg",
+      "sku": "CE-MB-004",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Dulhan Makeup Boxes - Design CE-MB-004",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-makup-boxes/download%20%284%29.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/download (4).jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/download (5).jpg",
+      "sku": "CE-MB-005",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Dulhan Makeup Boxes - Design CE-MB-005",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-makup-boxes/download%20%285%29.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/download (5).jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/download (6).webp",
+      "sku": "CE-MB-006",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Dulhan Makeup Boxes - Design CE-MB-006",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-makup-boxes/download%20%286%29.webp",
+      "rawPath": "raw_data/dulhan-makup-boxes/download (6).webp"
+    },
+    {
+      "id": "dulhan-makup-boxes/download (7).jpg",
+      "sku": "CE-MB-007",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Dulhan Makeup Boxes - Design CE-MB-007",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-makup-boxes/download%20%287%29.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/download (7).jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/download (8).jpg",
+      "sku": "CE-MB-008",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Dulhan Makeup Boxes - Design CE-MB-008",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-makup-boxes/download%20%288%29.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/download (8).jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/download.jpg",
+      "sku": "CE-MB-009",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Dulhan Makeup Boxes - Design CE-MB-009",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-makup-boxes/download.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/download.jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/Elegant Purple Jewellery Organizer Box _ Stylish Jewelry Storage Case.jpg",
+      "sku": "CE-MB-010",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Elegant Purple Jewellery Organizer Box Stylish Jewelry Storage",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-makup-boxes/Elegant%20Purple%20Jewellery%20Organizer%20Box%20_%20Stylish%20Jewelry%20Storage%20Case.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/Elegant Purple Jewellery Organizer Box _ Stylish Jewelry Storage Case.jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/hair assessor.jpg",
+      "sku": "CE-MB-011",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Hair Assessor",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-makup-boxes/hair%20assessor.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/hair assessor.jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/Make up box.jpg",
+      "sku": "CE-MB-012",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Make up box",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-makup-boxes/Make%20up%20box.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/Make up box.jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/Makeup bag.jpg",
+      "sku": "CE-MB-013",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Makeup bag",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-makup-boxes/Makeup%20bag.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/Makeup bag.jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/nice.jpg",
+      "sku": "CE-MB-014",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Nice",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-makup-boxes/nice.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/nice.jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/Pearl-Studded Luxury Makeup Case with Floral Accents and Premium Cosmetic Essentials Inside.jpg",
+      "sku": "CE-MB-015",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Pearl Studded Luxury Makeup Case with Floral Accents and",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-makup-boxes/Pearl-Studded%20Luxury%20Makeup%20Case%20with%20Floral%20Accents%20and%20Premium%20Cosmetic%20Essentials%20Inside.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/Pearl-Studded Luxury Makeup Case with Floral Accents and Premium Cosmetic Essentials Inside.jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/Whimsical Floral Glam Makeup Kit with Luxury Brushes & Glitter Lipsticks for Dreamy Beauty Looks.jpg",
+      "sku": "CE-MB-016",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Whimsical Floral Glam Makeup Kit with Luxury Brushes & Glitter",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-makup-boxes/Whimsical%20Floral%20Glam%20Makeup%20Kit%20with%20Luxury%20Brushes%20%26%20Glitter%20Lipsticks%20for%20Dreamy%20Beauty%20Looks.jpg",
+      "rawPath": "raw_data/dulhan-makup-boxes/Whimsical Floral Glam Makeup Kit with Luxury Brushes & Glitter Lipsticks for Dreamy Beauty Looks.jpg"
+    },
+    {
+      "id": "dulhan-makup-boxes/🌟 Gloss Gems Studio _ Unlocking Your Ultimate Aesthetic & Radiance_ (1).webp",
+      "sku": "CE-MB-017",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Gloss Gems Studio Unlocking Your Ultimate Aesthetic & Radiance",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-makup-boxes/%F0%9F%8C%9F%20Gloss%20Gems%20Studio%20_%20Unlocking%20Your%20Ultimate%20Aesthetic%20%26%20Radiance_%20%281%29.webp",
+      "rawPath": "raw_data/dulhan-makup-boxes/🌟 Gloss Gems Studio _ Unlocking Your Ultimate Aesthetic & Radiance_ (1).webp"
+    },
+    {
+      "id": "dulhan-makup-boxes/🌟 Gloss Gems Studio _ Unlocking Your Ultimate Aesthetic & Radiance_.webp",
+      "sku": "CE-MB-018",
+      "category": "dulhan-makup-boxes",
+      "categoryCode": "MB",
+      "title": "Gloss Gems Studio Unlocking Your Ultimate Aesthetic & Radiance",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-makup-boxes/%F0%9F%8C%9F%20Gloss%20Gems%20Studio%20_%20Unlocking%20Your%20Ultimate%20Aesthetic%20%26%20Radiance_.webp",
+      "rawPath": "raw_data/dulhan-makup-boxes/🌟 Gloss Gems Studio _ Unlocking Your Ultimate Aesthetic & Radiance_.webp"
     },
     {
       "id": "ear-rings/Andkiss Faux Pearl Drop Earrings.jpg",
