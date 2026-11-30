@@ -1,7 +1,7 @@
 {
   "brand": "Capten Express Wholesale Market",
-  "generatedAt": "2026-11-30T07:47:31Z",
-  "totalProducts": 254,
+  "generatedAt": "2026-11-30T07:52:10Z",
+  "totalProducts": 273,
   "categories": [
     {
       "id": "bags",
@@ -13,6 +13,17 @@
         "bn": "লেডিস ব্যাগ ও ক্লাচ"
       },
       "count": 76
+    },
+    {
+      "id": "dulhan-churi",
+      "code": "DC",
+      "order": 2,
+      "names": {
+        "en": "Dulhan Churi & Bangles",
+        "hi": "दुल्हन चूड़ी और कंगन",
+        "bn": "দুলহন চুড়ি ও বালা"
+      },
+      "count": 19
     },
     {
       "id": "dulhan-makup-boxes",
@@ -841,6 +852,196 @@
       "isAutoTitle": true,
       "image": "raw_data/bags/%D0%A1%D1%83%D0%BC%D0%BA%D0%B0.jpeg",
       "rawPath": "raw_data/bags/Сумка.jpeg"
+    },
+    {
+      "id": "dulhan-churi/1mlry_512.avif",
+      "sku": "CE-DC-001",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Dulhan Churi - Design CE-DC-001",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-churi/1mlry_512.avif",
+      "rawPath": "raw_data/dulhan-churi/1mlry_512.avif"
+    },
+    {
+      "id": "dulhan-churi/2-6-2-6-na-1-bangles216-bridal-set-lathi-original-imahmfjq5ggd5wgx.jpeg",
+      "sku": "CE-DC-002",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "2 6 2 6 Na 1 Bangles216 Bridal Set Lathi",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-churi/2-6-2-6-na-1-bangles216-bridal-set-lathi-original-imahmfjq5ggd5wgx.jpeg",
+      "rawPath": "raw_data/dulhan-churi/2-6-2-6-na-1-bangles216-bridal-set-lathi-original-imahmfjq5ggd5wgx.jpeg"
+    },
+    {
+      "id": "dulhan-churi/2-6-2-6-na-1-bangles243-dulhan-chura-set-trading-set-original-imahmp7nhzfuhs6m.jpeg",
+      "sku": "CE-DC-003",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "2 6 2 6 Na 1 Bangles243 Dulhan Chura Set Trading Set",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-churi/2-6-2-6-na-1-bangles243-dulhan-chura-set-trading-set-original-imahmp7nhzfuhs6m.jpeg",
+      "rawPath": "raw_data/dulhan-churi/2-6-2-6-na-1-bangles243-dulhan-chura-set-trading-set-original-imahmp7nhzfuhs6m.jpeg"
+    },
+    {
+      "id": "dulhan-churi/Bridal Churi Collection For Wedding Glam 👰.jpg",
+      "sku": "CE-DC-004",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Bridal Churi Collection For Wedding Glam",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-churi/Bridal%20Churi%20Collection%20For%20Wedding%20Glam%20%F0%9F%91%B0.jpg",
+      "rawPath": "raw_data/dulhan-churi/Bridal Churi Collection For Wedding Glam 👰.jpg"
+    },
+    {
+      "id": "dulhan-churi/download (67).jpg",
+      "sku": "CE-DC-005",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Dulhan Churi - Design CE-DC-005",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-churi/download%20%2867%29.jpg",
+      "rawPath": "raw_data/dulhan-churi/download (67).jpg"
+    },
+    {
+      "id": "dulhan-churi/download (68).webp",
+      "sku": "CE-DC-006",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Dulhan Churi - Design CE-DC-006",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-churi/download%20%2868%29.webp",
+      "rawPath": "raw_data/dulhan-churi/download (68).webp"
+    },
+    {
+      "id": "dulhan-churi/download (69).webp",
+      "sku": "CE-DC-007",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Dulhan Churi - Design CE-DC-007",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-churi/download%20%2869%29.webp",
+      "rawPath": "raw_data/dulhan-churi/download (69).webp"
+    },
+    {
+      "id": "dulhan-churi/download (70).jpg",
+      "sku": "CE-DC-008",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Dulhan Churi - Design CE-DC-008",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-churi/download%20%2870%29.jpg",
+      "rawPath": "raw_data/dulhan-churi/download (70).jpg"
+    },
+    {
+      "id": "dulhan-churi/download (71).jpg",
+      "sku": "CE-DC-009",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Dulhan Churi - Design CE-DC-009",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-churi/download%20%2871%29.jpg",
+      "rawPath": "raw_data/dulhan-churi/download (71).jpg"
+    },
+    {
+      "id": "dulhan-churi/Elegant Blue Glass Bangles Set ✨.webp",
+      "sku": "CE-DC-010",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Elegant Blue Glass Bangles Set",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-churi/Elegant%20Blue%20Glass%20Bangles%20Set%20%E2%9C%A8.webp",
+      "rawPath": "raw_data/dulhan-churi/Elegant Blue Glass Bangles Set ✨.webp"
+    },
+    {
+      "id": "dulhan-churi/Glass bangles.jpg",
+      "sku": "CE-DC-011",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Glass bangles",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-churi/Glass%20bangles.jpg",
+      "rawPath": "raw_data/dulhan-churi/Glass bangles.jpg"
+    },
+    {
+      "id": "dulhan-churi/Green Bridal Chooda - Alternative Wedding Bangles 2026.webp",
+      "sku": "CE-DC-012",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Green Bridal Chooda Alternative Wedding Bangles 2026",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-churi/Green%20Bridal%20Chooda%20-%20Alternative%20Wedding%20Bangles%202026.webp",
+      "rawPath": "raw_data/dulhan-churi/Green Bridal Chooda - Alternative Wedding Bangles 2026.webp"
+    },
+    {
+      "id": "dulhan-churi/Juaylari.jpg",
+      "sku": "CE-DC-013",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Juaylari",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-churi/Juaylari.jpg",
+      "rawPath": "raw_data/dulhan-churi/Juaylari.jpg"
+    },
+    {
+      "id": "dulhan-churi/kacher churi.webp",
+      "sku": "CE-DC-014",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Kacher Churi",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-churi/kacher%20churi.webp",
+      "rawPath": "raw_data/dulhan-churi/kacher churi.webp"
+    },
+    {
+      "id": "dulhan-churi/Peony Bouquet Multicolour Bangle Set.jpg",
+      "sku": "CE-DC-015",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Peony Bouquet Multicolour Bangle Set",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-churi/Peony%20Bouquet%20Multicolour%20Bangle%20Set.jpg",
+      "rawPath": "raw_data/dulhan-churi/Peony Bouquet Multicolour Bangle Set.jpg"
+    },
+    {
+      "id": "dulhan-churi/Taiba's Bloom n Glamour wedding bangles.webp",
+      "sku": "CE-DC-016",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Taiba's Bloom n Glamour wedding bangles",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-churi/Taiba%27s%20Bloom%20n%20Glamour%20wedding%20bangles.webp",
+      "rawPath": "raw_data/dulhan-churi/Taiba's Bloom n Glamour wedding bangles.webp"
+    },
+    {
+      "id": "dulhan-churi/“Pearl Radiance – Gold & Silver Bangles 🌸✨”.jpg",
+      "sku": "CE-DC-017",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Pearl Radiance Gold & Silver Bangles",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-churi/%E2%80%9CPearl%20Radiance%20%E2%80%93%20Gold%20%26%20Silver%20Bangles%20%F0%9F%8C%B8%E2%9C%A8%E2%80%9D.jpg",
+      "rawPath": "raw_data/dulhan-churi/“Pearl Radiance – Gold & Silver Bangles 🌸✨”.jpg"
+    },
+    {
+      "id": "dulhan-churi/✨ Elegant Bridal Mehndi with Olive Green Bangles _ Wedding Hand Inspiration.jpg",
+      "sku": "CE-DC-018",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Elegant Bridal Mehndi with Olive Green Bangles Wedding Hand",
+      "isAutoTitle": false,
+      "image": "raw_data/dulhan-churi/%E2%9C%A8%20Elegant%20Bridal%20Mehndi%20with%20Olive%20Green%20Bangles%20_%20Wedding%20Hand%20Inspiration.jpg",
+      "rawPath": "raw_data/dulhan-churi/✨ Elegant Bridal Mehndi with Olive Green Bangles _ Wedding Hand Inspiration.jpg"
+    },
+    {
+      "id": "dulhan-churi/💚✨.jpg",
+      "sku": "CE-DC-019",
+      "category": "dulhan-churi",
+      "categoryCode": "DC",
+      "title": "Dulhan Churi - Design CE-DC-019",
+      "isAutoTitle": true,
+      "image": "raw_data/dulhan-churi/%F0%9F%92%9A%E2%9C%A8.jpg",
+      "rawPath": "raw_data/dulhan-churi/💚✨.jpg"
     },
     {
       "id": "dulhan-makup-boxes/download (1).jpg",
